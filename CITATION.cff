@@ -1,0 +1,48 @@
+{
+  "cff-version": "1.2.0",
+  "message": "Please cite this version of the dataset.",
+  "type": "dataset",
+  "authors": [
+    {
+      "family-names": "Chu",
+      "given-names": "Chen-Yu",
+      "orcid": "https://orcid.org/0009-0003-9738-6914"
+    }
+  ],
+  "title": "《傷寒辨術》（淺田宗伯，千葉大學附屬圖書館亥鼻分館，國書 300055543） / Shōkan benjutsu — Reading Zhang Zhongjing in Edo Japan (1845)",
+  "doi": "10.5281/zenodo.25432172",
+  "version": "0.1.0",
+  "date-released": "2026-12-20",
+  "keywords": [
+    "醫學史",
+    "History of medicine",
+    "日本醫學史",
+    "History of Japanese medicine",
+    "江戶時代",
+    "Edo period",
+    "漢方醫學",
+    "Kampo medicine",
+    "傷寒論",
+    "Shanghan lun",
+    "張仲景",
+    "Zhang Zhongjing",
+    "淺田宗伯",
+    "Asada Sōhaku",
+    "醫學教育",
+    "Medical education",
+    "醫學書目",
+    "Medical bibliography",
+    "古籍校勘",
+    "Textual criticism",
+    "讀者批注",
+    "Marginalia",
+    "漢文訓讀",
+    "Kanbun kundoku",
+    "出版史",
+    "History of publishing",
+    "數位人文",
+    "Digital humanities"
+  ],
+  "repository-code": "https://github.com/poplolioi11/chiba-300055543-shokan-benjutsu",
+  "license": "CC-BY-4.0"
+}

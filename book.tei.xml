@@ -1,0 +1,706 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader><fileDesc><titleStmt><title>《傷寒辨術》（淺田宗伯，千葉大學附屬圖書館亥鼻分館，國書 300055543） / Shōkan benjutsu — Reading Zhang Zhongjing in Edo Japan (1845)</title><editor>Chen-Yu Chu</editor></titleStmt><publicationStmt><publisher>Zenodo</publisher><idno type="DOI">10.5281/zenodo.25432172</idno><availability><p>Editorial material CC BY 4.0. See LICENSE.md.</p></availability></publicationStmt><sourceDesc><p>「傷寒弁術」（千葉大学附属図書館所蔵・提供）を翻刻・編集。 <ref target="https://kokusho.nijl.ac.jp/biblio/300055543">83248</ref></p></sourceDesc></fileDesc><encodingDesc><editorialDecl><p>〖 〗為暫讀，□ 為未辨，〔 〕內為小字或返點，｜分隔雙行。閱讀本用圓括號合讀雙行，略去返點，保留可辨句讀，不補現代標點。書眉、藏印及朱筆範圍見幅註。 ab represents a contents entry or vertical column. Small type is encoded with hi, uncertainty with unclear.</p></editorialDecl></encodingDesc></teiHeader><text><body><div><head>傷寒辨術</head><pb n="001" facs="https://kokusho.nijl.ac.jp/biblio/300055543/canvas/0"/>
+<pb n="002" facs="https://kokusho.nijl.ac.jp/biblio/300055543/canvas/1"/>
+<pb n="003" facs="https://kokusho.nijl.ac.jp/biblio/300055543/canvas/2"/>
+<ab xml:id="c003L01" type="label" n="L01">栗園淺田先生著</ab>
+<ab xml:id="c003L02" type="label" n="L02">傷寒辨術</ab>
+<ab xml:id="c003L03" type="label" n="L03">勿誤藥室藏</ab>
+<pb n="004" facs="https://kokusho.nijl.ac.jp/biblio/300055543/canvas/3"/>
+<ab xml:id="c004L01" type="label" n="L01">栗園淺田先生著</ab>
+<ab xml:id="c004L02" type="label" n="L02">傷寒辨術</ab>
+<ab xml:id="c004L03" type="label" n="L03">勿誤藥室藏</ab>
+<pb n="005" facs="https://kokusho.nijl.ac.jp/biblio/300055543/canvas/4"/>
+<ab xml:id="c005L01" type="column" n="L01">傷寒辨術序</ab>
+<ab xml:id="c005L02" type="column" n="L02">別於李朱之方、而謂之古方、蓋昉於宋</ab>
+<ab xml:id="c005L03" type="column" n="L03">元以還、而今世因之、夫方豈有古今之</ab>
+<ab xml:id="c005L04" type="column" n="L04">殊哉、古之人猶今之人、今之病即古之</ab>
+<ab xml:id="c005L05" type="column" n="L05">病也、世之爲醫者、惟利祿是求、徇人情</ab>
+<ab xml:id="c005L06" type="column" n="L06">所好而爲之、故術意不精焉、非不剽割</ab>
+<pb n="006" facs="https://kokusho.nijl.ac.jp/biblio/300055543/canvas/5"/>
+<ab xml:id="c006R01" type="column" n="R01">仲景、掇拾孫華、而妄以己見屬綴其間、如</ab>
+<ab xml:id="c006R02" type="column" n="R02">斷裂美錦、綴以敗絮、索然精華喪、方雖</ab>
+<ab xml:id="c006R03" type="column" n="R03">古猶今也、唯讀書究術之士、以古經爲</ab>
+<ab xml:id="c006R04" type="column" n="R04">源流、以方法爲舟楫、胸次灑落、天機浩</ab>
+<ab xml:id="c006R05" type="column" n="R05">然、得於手、應於心、而後假方以療疾、故</ab>
+<ab xml:id="c006R06" type="column" n="R06">劉張李朱之說、与夫里巷俗間之法、皆</ab>
+<ab xml:id="c006L01" type="column" n="L01">融會而貫通之、其方不越日用之恒、其</ab>
+<ab xml:id="c006L02" type="column" n="L02">理不違古聖之旨、方雖今猶古也、方之</ab>
+<ab xml:id="c006L03" type="column" n="L03">古、不古於襲古人之成方、而古於得古</ab>
+<ab xml:id="c006L04" type="column" n="L04">人之術之意之、之不能得、不獨取之仲</ab>
+<ab xml:id="c006L05" type="column" n="L05">景者非古方、即所之孫吳亦非古方也、</ab>
+<ab xml:id="c006L06" type="column" n="L06">故曰國奕不廢舊譜、而不執舊譜、國醫</ab>
+<pb n="007" facs="https://kokusho.nijl.ac.jp/biblio/300055543/canvas/6"/>
+<ab xml:id="c007R01" type="column" n="R01">不泥古方、而不離古方、今乃輕佻浮俠、</ab>
+<ab xml:id="c007R02" type="column" n="R02">自詭於古聖醫教之外、誰肯信之、余持</ab>
+<ab xml:id="c007R03" type="column" n="R03">此論久矣、試以語醫、多愠于色而怒於</ab>
+<ab xml:id="c007R04" type="column" n="R04">言者、獨淺田宗伯<hi rend="small">惟常</hi>聞而悅之、宗伯</ab>
+<ab xml:id="c007R05" type="column" n="R05">負雋異之才、登稟箕業、來自信陽、懸</ab>
+<ab xml:id="c007R06" type="column" n="R06">壺江都、日以活人爲意、而尤好古方、所著</ab>
+<ab xml:id="c007L01" type="column" n="L01">傷寒辨術一書、直抒胸臆、卓然有得、而</ab>
+<ab xml:id="c007L02" type="column" n="L02">不踏世醫鹵莽之弊、其爲人也、篤於學、</ab>
+<ab xml:id="c007L03" type="column" n="L03">精於方術、以古經爲師、而於利祿無所</ab>
+<ab xml:id="c007L04" type="column" n="L04">慕焉、故其立論醇正、處治精當、得古人</ab>
+<ab xml:id="c007L05" type="column" n="L05">之術意、而不爲苟作、使之益進而不已、</ab>
+<ab xml:id="c007L06" type="column" n="L06">其至於古人之域無疑也、嗚呼、凌其流</ab>
+<pb n="008" facs="https://kokusho.nijl.ac.jp/biblio/300055543/canvas/7"/>
+<ab xml:id="c008R01" type="column" n="R01">而溯其源、古人豈遠乎哉、</ab>
+<ab xml:id="c008R02" type="column" n="R02">天保九年戊戌仲秋下澣</ab>
+<ab xml:id="c008R03" type="column" n="R03">喜多村寬士栗撰</ab>
+<ab xml:id="c008R04" type="column" n="R04">馬場文安書</ab>
+<ab xml:id="c008L01" type="label" n="L01">傷寒辨術</ab>
+<ab xml:id="c008L02" type="label" n="L02">信濃　淺田惟常　著</ab>
+<ab xml:id="c008L03" type="column" n="L03">傷寒之爲病、最厲矣、其爲<hi rend="small">レ</hi>術、亦難矣、故醫之於<hi rend="small">レ</hi>古、不<hi rend="small">レ</hi></ab>
+<ab xml:id="c008L04" type="column" n="L04">傳<hi rend="small">二</hi>之書、<hi rend="small">一</hi>而傳<hi rend="small">二</hi>之言、<hi rend="small">一</hi>秦漢之際、雖<hi rend="small">レ</hi>有<hi rend="small">二</hi>一二言及焉者、<hi rend="small">一</hi>徒</ab>
+<ab xml:id="c008L05" type="column" n="L05">論<hi rend="small">二</hi>其理、<hi rend="small">一</hi>又何有<hi rend="small">下</hi>其術之可<hi rend="small">レ</hi>考<hi rend="small">二</hi>於今<hi rend="small">一</hi>者<hi rend="small">上</hi>哉、可<hi rend="small">下</hi>據<hi rend="small">二</hi>其書<hi rend="small">一</hi>而</ab>
+<ab xml:id="c008L06" type="column" n="L06">徵<hi rend="small">中</hi>於今<hi rend="small">上</hi>者、特有<hi rend="small">二</hi>張仲景氏在<hi rend="small">一</hi>焉、雖<hi rend="small">レ</hi>然當<hi rend="small">二</hi>其書之散逸</ab>
+<ab xml:id="c008L07" type="column" n="L07">也、編<hi rend="small">二</hi>次于王叔和氏、<hi rend="small">一</hi>而又編<hi rend="small">二</hi>錄于高繼仲氏<hi rend="small">一</hi>焉、是以</ab>
+<ab xml:id="c008L08" type="column" n="L08">僞章雜而法度廢矣、異言混而名稱亂矣、舊編遂亡、</ab>
+<ab xml:id="c008L09" type="column" n="L09">而新編盛行<hi rend="small">二</hi>於世、<hi rend="small">一</hi>而後之學者、不<hi rend="small">レ</hi>能<hi rend="small">レ</hi>窺<hi rend="small">二</hi>仲景氏之微</ab>
+<ab xml:id="c008L10" type="column" n="L10">旨<hi rend="small">一</hi>者、職此之由、悲哉、獨明方中行卓<hi rend="small">二</hi>越諸子、<hi rend="small">一</hi>削<hi rend="small">二</hi>僞例</ab>
+<pb n="009" facs="https://kokusho.nijl.ac.jp/biblio/300055543/canvas/8"/>
+<ab xml:id="c009R01" type="column" n="R01">更<hi rend="small">二</hi>編次、<hi rend="small">一</hi>以作<hi rend="small">二</hi>條辨、<hi rend="small">一</hi>喩程二氏亦續<hi rend="small">二</hi>其緒、<hi rend="small">一</hi>而尚論之、<hi rend="small">一</hi>條<hi rend="small">二</hi></ab>
+<ab xml:id="c009R02" type="column" n="R02">辨之、<hi rend="small">一</hi>於<hi rend="small">レ</hi>是乎王高二家之所<hi rend="small">レ</hi>紊、初彰然三氏之功不<hi rend="small">二</hi></ab>
+<ab xml:id="c009R03" type="column" n="R03">亦偉<hi rend="small">一</hi>乎、然三氏者之說、亦一薰一蕕、要欲<hi rend="small">下</hi>遺<hi rend="small">二</hi>王氏之</ab>
+<ab xml:id="c009R04" type="column" n="R04">臭、<hi rend="small">一</hi>而流<hi rend="small">中</hi>己之芳<hi rend="small">上</hi>耳、焉得<hi rend="small">下</hi>盡<hi rend="small">二</hi>仲景氏之微旨、<hi rend="small">一</hi>而不<hi rend="small">上</hi><hi rend="small">レ</hi>失<hi rend="small">二</hi>古</ab>
+<ab xml:id="c009R05" type="column" n="R05">義<hi rend="small">一</hi>乎哉、鳴乎千歲之頃、西土之大、爲<hi rend="small">レ</hi>醫者其麗不<hi rend="small">レ</hi>億、</ab>
+<ab xml:id="c009R06" type="column" n="R06">而無<hi rend="small">下</hi>復一人得<hi rend="small">二</hi>仲景氏之微旨<hi rend="small">一</hi>者、<hi rend="small">上</hi>況於<hi rend="small">二</hi>我東方<hi rend="small">一</hi>乎、建</ab>
+<ab xml:id="c009R07" type="column" n="R07">寧以來、文明之化大行、復古之士如<hi rend="small">二</hi>伊氏荻氏<hi rend="small">一</hi>者、勃</ab>
+<ab xml:id="c009R08" type="column" n="R08">勃相繼而興、聖人之道、煥然<hi rend="small">二</hi>於我東方、<hi rend="small">一</hi>蓋非<hi rend="small">二</hi>宋元諸</ab>
+<ab xml:id="c009R09" type="column" n="R09">子所<hi rend="small">二</hi>能及<hi rend="small">一</hi>也、乃若<hi rend="small">レ</hi>吾技亦且沐<hi rend="small">二</hi>其餘風、<hi rend="small">一</hi>豪傑輩出、先</ab>
+<ab xml:id="c009R10" type="column" n="R10">有<hi rend="small">二</hi>丹水先生、<hi rend="small">一</hi>得<hi rend="small">二</hi>其綱領、<hi rend="small">一</hi>而金聲<hi rend="small">レ</hi>之、後有<hi rend="small">二</hi>良山先生、<hi rend="small">一</hi>舉<hi rend="small">二</hi></ab>
+<ab xml:id="c009L01" type="column" n="L01">其條理、<hi rend="small">一</hi>而玉<hi rend="small">二</hi>振之、<hi rend="small">一</hi>而次<hi rend="small">レ</hi>之者、爲<hi rend="small">二</hi>秀菴先生、<hi rend="small">一</hi>乃主<hi rend="small">二</hi>其師</ab>
+<ab xml:id="c009L02" type="column" n="L02">說、<hi rend="small">一</hi>以唱<hi rend="small">二</hi>復古、<hi rend="small">一</hi>破<hi rend="small">三</hi>魏晉呂還之陋習、<hi rend="small">一</hi>以立<hi rend="small">二</hi>一家之言、<hi rend="small">一</hi>可<hi rend="small">レ</hi></ab>
+<ab xml:id="c009L03" type="column" n="L03">謂<hi rend="small">二</hi>豪傑之士<hi rend="small">一</hi>矣、雖<hi rend="small">レ</hi>然其操心之銳、不<hi rend="small">レ</hi>屑<hi rend="small">二</hi>扁鵲仲景、<hi rend="small">一</hi>則</ab>
+<ab xml:id="c009L04" type="column" n="L04">所<hi rend="small">レ</hi>謂復古者前旣無<hi rend="small">レ</hi>徵、後亦何復之有、亦唯吾用<hi rend="small">二</hi>我</ab>
+<ab xml:id="c009L05" type="column" n="L05">法、<hi rend="small">一</hi>以議<hi rend="small">二</hi>古人<hi rend="small">一</hi>耳、非<hi rend="small">レ</hi>僭則妄矣、若<hi rend="small">二</hi>東洞先生、<hi rend="small">一</hi>則不<hi rend="small">レ</hi>然、立<hi rend="small">二</hi></ab>
+<ab xml:id="c009L06" type="column" n="L06">法於扁鵲、<hi rend="small">一</hi>取<hi rend="small">二</hi>方於仲景、<hi rend="small">一</hi>攻擊是務、以解<hi rend="small">二</hi>溫補之惑、<hi rend="small">一</hi>先</ab>
+<ab xml:id="c009L07" type="column" n="L07">生之於<hi rend="small">レ</hi>術可<hi rend="small">レ</hi>謂<hi rend="small">レ</hi>達矣、然至<hi rend="small">二</hi>傷寒之論、<hi rend="small">一</hi>欲<hi rend="small">レ</hi>黜<hi rend="small">二</hi>其屬辭、<hi rend="small">一</hi>或</ab>
+<ab xml:id="c009L08" type="column" n="L08">累<hi rend="small">二</hi>其正言、<hi rend="small">一</hi>亦爲<hi rend="small">レ</hi>可<hi rend="small">レ</hi>恨、深齋先生蓋有<hi rend="small">レ</hi>見<hi rend="small">二</hi>乎此<hi rend="small">一</hi>矣、乃於<hi rend="small">二</hi></ab>
+<ab xml:id="c009L09" type="column" n="L09">本論<hi rend="small">一</hi>竭<hi rend="small">レ</hi>意極<hi rend="small">レ</hi>慮、其所<hi rend="small">レ</hi>著言不<hi rend="small">二</hi>苟述、<hi rend="small">一</hi>事不<hi rend="small">二</hi>預設、<hi rend="small">一</hi>辨<hi rend="small">レ</hi>證推<hi rend="small">レ</hi></ab>
+<ab xml:id="c009L10" type="column" n="L10">例、祇歸<hi rend="small">二</hi>于正實、<hi rend="small">一</hi>而後之志<hi rend="small">二</hi>于古法<hi rend="small">一</hi>者、肆知<hi rend="small">二</hi>其不<hi rend="small">一レ</hi>可<hi rend="small">レ</hi>不</ab>
+<pb n="010" facs="https://kokusho.nijl.ac.jp/biblio/300055543/canvas/9"/>
+<ab xml:id="c010R01" type="column" n="R01">親<hi rend="small">二</hi>則于茲<hi rend="small">一</hi>焉、則仲景氏之微意、至<hi rend="small">レ</hi>此稍顯<hi rend="small">二</hi>於世、<hi rend="small">一</hi>此豈</ab>
+<ab xml:id="c010R02" type="column" n="R02">天誘<hi rend="small">二</hi>其衷、<hi rend="small">一</hi>以報<hi rend="small">二</hi>仲景氏<hi rend="small">一</hi>非邪、予讀<hi rend="small">二</hi>其書<hi rend="small">一</hi>喟然歎曰異</ab>
+<ab xml:id="c010R03" type="column" n="R03">哉時乎、仲景氏之道、彼土而將<hi rend="small">レ</hi>及<hi rend="small">二</hi>夷滅、<hi rend="small">一</hi>其衰若<hi rend="small">レ</hi>斯其</ab>
+<ab xml:id="c010R04" type="column" n="R04">甚、而天之未<hi rend="small">レ</hi>喪<hi rend="small">二</hi>斯文、<hi rend="small">一</hi>詒<hi rend="small">二</hi>乎彼<hi rend="small">一</hi>者、藉<hi rend="small">二</hi>先生<hi rend="small">一</hi>再伸<hi rend="small">二</hi>乎此、<hi rend="small">一</hi>亦</ab>
+<ab xml:id="c010R05" type="column" n="R05">唯昭代文化之所<hi rend="small">レ</hi>使、豈不<hi rend="small">二</hi>愉快<hi rend="small">一</hi>哉、然先生之爲<hi rend="small">レ</hi>業、欲<hi rend="small">下</hi></ab>
+<ab xml:id="c010R06" type="column" n="R06">芟<hi rend="small">二</hi>刈諸家之荊棘、<hi rend="small">一</hi>以闡<hi rend="small">中</hi>古醫之道、<hi rend="small">上</hi>則其言不<hi rend="small">レ</hi>得<hi rend="small">レ</hi>不<hi rend="small">レ</hi>辨、</ab>
+<ab xml:id="c010R07" type="column" n="R07">辨則煩、欲<hi rend="small">下</hi>據<hi rend="small">二</hi>古之規則、<hi rend="small">一</hi>以體<hi rend="small">中</hi>今之病、<hi rend="small">上</hi>則其事不<hi rend="small">レ</hi>得<hi rend="small">レ</hi>不<hi rend="small">レ</hi></ab>
+<ab xml:id="c010R08" type="column" n="R08">詳、詳則雜、煩而且雜、讀者或謂不<hi rend="small">レ</hi>切<hi rend="small">二</hi>乎治術<hi rend="small">一</hi>也、余之</ab>
+<ab xml:id="c010R09" type="column" n="R09">憾<hi rend="small">二</hi>先生<hi rend="small">一</hi>亦憾<hi rend="small">下</hi>其憾<hi rend="small">二</hi>諸家、<hi rend="small">一</hi>而先生自爲<hi rend="small">中</hi>諸家<hi rend="small">上</hi>也、於<hi rend="small">レ</hi>是余</ab>
+<ab xml:id="c010R10" type="column" n="R10">不敏、亦不<hi rend="small">二</hi>自揣、<hi rend="small">一</hi>乃復執<hi rend="small">二</hi>仲景氏書、<hi rend="small">一</hi>研精覃思、以忘<hi rend="small">二</hi>寢</ab>
+<ab xml:id="c010L01" type="column" n="L01">食、<hi rend="small">一</hi>有<hi rend="small">レ</hi>年<hi rend="small">二</hi>于茲、<hi rend="small">一</hi>今也頗似<hi rend="small">レ</hi>有<hi rend="small">レ</hi>窺<hi rend="small">二</hi>其一斑、<hi rend="small">一</hi>將<hi rend="small">レ</hi>有<hi rend="small">レ</hi>所<hi rend="small">二</hi>采擇、<hi rend="small">一</hi>或</ab>
+<ab xml:id="c010L02" type="column" n="L02">曰、叔和得<hi rend="small">二</hi>殘闕之餘、<hi rend="small">一</hi>銓次而復<hi rend="small">二</hi>舊觀、<hi rend="small">一</hi>微<hi rend="small">二</hi>叔和<hi rend="small">一</hi>我其左</ab>
+<ab xml:id="c010L03" type="column" n="L03">衽乎、又何改作、余曰、六經法度、以<hi rend="small">二</hi>叔和氏<hi rend="small">一</hi>而傳、亦以<hi rend="small">二</hi></ab>
+<ab xml:id="c010L04" type="column" n="L04">叔和氏<hi rend="small">一</hi>而晦、一則以<hi rend="small">二</hi>素靈<hi rend="small">一</hi>泊<hi rend="small">レ</hi>之、一則以<hi rend="small">二</hi>臆說<hi rend="small">一</hi>參<hi rend="small">レ</hi>之、是</ab>
+<ab xml:id="c010L05" type="column" n="L05">不<hi rend="small">レ</hi>可<hi rend="small">レ</hi>不<hi rend="small">二</hi>采擇<hi rend="small">一</hi>也已矣、或又曰、傷寒論雖<hi rend="small">レ</hi>非<hi rend="small">二</hi>仲景氏之</ab>
+<ab xml:id="c010L06" type="column" n="L06">舊、<hi rend="small">一</hi>亦比<hi rend="small">二</hi>他書、<hi rend="small">一</hi>江漢秋陽不<hi rend="small">レ</hi>可<hi rend="small">レ</hi>尚焉、且龜玉旣毀、欲<hi rend="small">二</hi>其</ab>
+<ab xml:id="c010L07" type="column" n="L07">完璧<hi rend="small">一</hi>恐不<hi rend="small">レ</hi>可<hi rend="small">レ</hi>得、是世之大弊、而吾道之榛棘也、此言</ab>
+<ab xml:id="c010L08" type="column" n="L08">一出、而後之學者、謂<hi rend="small">二</hi>古方書如<hi rend="small">一</hi>周鼎徒悅<hi rend="small">レ</hi>目、而采擇</ab>
+<ab xml:id="c010L09" type="column" n="L09">任<hi rend="small">レ</hi>意、改竄隨<hi rend="small">レ</hi>情、各構<hi rend="small">二</hi>一家之言、<hi rend="small">一</hi>驚然自用、終不<hi rend="small">レ</hi>律<hi rend="small">二</hi>仲</ab>
+<ab xml:id="c010L10" type="column" n="L10">景氏之法、<hi rend="small">一</hi>是何邪、抑其術峻絕、後人不<hi rend="small">レ</hi>可<hi rend="small">レ</hi>及而然歟、</ab>
+<pb n="011" facs="https://kokusho.nijl.ac.jp/biblio/300055543/canvas/10"/>
+<ab xml:id="c011R01" type="column" n="R01">將有<hi rend="small">二</hi>不<hi rend="small">レ</hi>滿<hi rend="small">レ</hi>意者<hi rend="small">一</hi>而然歟、何莫<hi rend="small">レ</hi>由<hi rend="small">二</hi>斯道<hi rend="small">一</hi>也、榛棘塞者千</ab>
+<ab xml:id="c011R02" type="column" n="R02">有餘歲、不<hi rend="small">二</hi>亦異<hi rend="small">一</hi>乎、夫傷寒論之所<hi rend="small">三</hi>以規<hi rend="small">二</hi>則於萬世<hi rend="small">一</hi>者、</ab>
+<ab xml:id="c011R03" type="column" n="R03">豈唯方乎哉、以<hi rend="small">下</hi>名數之森如、治法之嚴然、寫<hi rend="small">二</hi>陰陽之</ab>
+<ab xml:id="c011R04" type="column" n="R04">變化於其中、<hi rend="small">一</hi>而爲<hi rend="small">中</hi>諸病之矜式<hi rend="small">上</hi>也、是古先醫術之所<hi rend="small">レ</hi></ab>
+<ab xml:id="c011R05" type="column" n="R05">存、<hi rend="small">二</hi>媲<hi rend="small">二</hi>之於隋唐以降之方書、<hi rend="small">一</hi>奚翅霄壤、夫法者所<hi rend="small">下</hi>以</ab>
+<ab xml:id="c011R06" type="column" n="R06">辨<hi rend="small">二</hi>陰陽<hi rend="small">一</hi>而定<hi rend="small">中</hi>病位<hi rend="small">上</hi>也、方者所<hi rend="small">下</hi>以隨<hi rend="small">二</hi>其位、<hi rend="small">一</hi>而制<hi rend="small">中</hi>其宜<hi rend="small">上</hi>也、</ab>
+<ab xml:id="c011R07" type="column" n="R07">故法明而方有<hi rend="small">レ</hi>效、猶<hi rend="small">二</hi>規矩備而後奇工百出<hi rend="small">一</hi>也、是故</ab>
+<ab xml:id="c011R08" type="column" n="R08">讀<hi rend="small">二</hi>傷寒論<hi rend="small">一</hi>者在<hi rend="small">レ</hi>得<hi rend="small">二</hi>其法、<hi rend="small">一</hi>得<hi rend="small">二</hi>其法、<hi rend="small">一</hi>在<hi rend="small">三</hi>先擇<hi rend="small">二</hi>其言、<hi rend="small">一</hi>余嘗學<hi rend="small">二</hi></ab>
+<ab xml:id="c011R09" type="column" n="R09">古之術、<hi rend="small">一</hi>傍修<hi rend="small">二</hi>古言、<hi rend="small">一</hi>以<hi rend="small">レ</hi>言知<hi rend="small">レ</hi>世、以<hi rend="small">レ</hi>術知<hi rend="small">レ</hi>人、藉使叔和氏</ab>
+<ab xml:id="c011R10" type="column" n="R10">涵<hi rend="small">レ</hi>之、以<hi rend="small">二</hi>其似<hi rend="small">一</hi>者觀<hi rend="small">レ</hi>之如<hi rend="small">レ</hi>火、又何眩曜之有、是謂<hi rend="small">三</hi>之善</ab>
+<ab xml:id="c011L01" type="column" n="L01">讀<hi rend="small">二</hi>傷寒論<hi rend="small">一</hi>亦謂<hi rend="small">三</hi>善體<hi rend="small">二</hi>古之術<hi rend="small">一</hi>迺示<hi rend="small">二</hi>之同志之士<hi rend="small">一</hi>曰、欲<hi rend="small">レ</hi></ab>
+<ab xml:id="c011L02" type="column" n="L02">知<hi rend="small">二</hi>仲景氏之言<hi rend="small">一</hi>邪、不<hi rend="small">レ</hi>可<hi rend="small">レ</hi>不<hi rend="small">レ</hi>知<hi rend="small">下</hi>其非<hi rend="small">二</hi>仲景氏之言<hi rend="small">一</hi>者<hi rend="small">上</hi>何</ab>
+<ab xml:id="c011L03" type="column" n="L03">必不<hi rend="small">レ</hi>擇之有、</ab>
+<ab xml:id="c011L04" type="column" n="L04">仲景氏之道、金匱玉函昭昭乎游<hi rend="small">二</hi>於經脈藥石之藝<hi rend="small">一</hi></ab>
+<ab xml:id="c011L05" type="column" n="L05">者、孰不<hi rend="small">レ</hi>讀<hi rend="small">二</hi>其書<hi rend="small">一</hi>哉、然考<hi rend="small">二</hi>古之與<hi rend="small">レ</hi>今、較<hi rend="small">二</hi>方之與<hi rend="small">レ</hi>證、藥不<hi rend="small">二</hi></ab>
+<ab xml:id="c011L06" type="column" n="L06">與<hi rend="small">レ</hi>病畸、<hi rend="small">一</hi>治不<hi rend="small">二</hi>與<hi rend="small">レ</hi>時忤、<hi rend="small">一</hi>能契<hi rend="small">二</hi>仲景氏之規則<hi rend="small">一</hi>而後病之</ab>
+<ab xml:id="c011L07" type="column" n="L07">治與<hi rend="small">二</hi>不治<hi rend="small">一</hi>命也、孟子曰盡<hi rend="small">二</hi>其道<hi rend="small">一</hi>而死者正命也、若不<hi rend="small">レ</hi></ab>
+<ab xml:id="c011L08" type="column" n="L08">盡<hi rend="small">二</hi>其道、<hi rend="small">一</hi>而惟命是委、可<hi rend="small">レ</hi>謂<hi rend="small">レ</hi>罔也、夫人不幸爲<hi rend="small">二</hi>二竪所<hi rend="small">一</hi><hi rend="small">レ</hi></ab>
+<ab xml:id="c011L09" type="column" n="L09">侵、六賊所<hi rend="small">レ</hi>苦也、有<hi rend="small">二</hi>治而可<hi rend="small">レ</hi>治者、<hi rend="small">一</hi>有<hi rend="small">二</hi>不<hi rend="small">レ</hi>治而自治者、<hi rend="small">一</hi>有<hi rend="small">二</hi></ab>
+<ab xml:id="c011L10" type="column" n="L10">治而不<hi rend="small">レ</hi>可<hi rend="small">レ</hi>治者、<hi rend="small">一</hi>蓋其治而不<hi rend="small">レ</hi>可<hi rend="small">レ</hi>治者、醫緩辭<hi rend="small">二</hi>諸晉侯、<hi rend="small">一</hi></ab>
+<pb n="012" facs="https://kokusho.nijl.ac.jp/biblio/300055543/canvas/11"/>
+<ab xml:id="c012R01" type="column" n="R01">扁鵲望<hi rend="small">二</hi>桓公<hi rend="small">一</hi>而走、仲景氏亦云<hi rend="small">二</hi>不治、<hi rend="small">一</hi>云<hi rend="small">レ</hi>死、惟其治而</ab>
+<ab xml:id="c012R02" type="column" n="R02">可<hi rend="small">レ</hi>治者、世醫或不<hi rend="small">レ</hi>能<hi rend="small">レ</hi>治<hi rend="small">レ</hi>之、實雖<hi rend="small">二</hi>其拙之所<hi rend="small">一</hi><hi rend="small">レ</hi>致、乎大率</ab>
+<ab xml:id="c012R03" type="column" n="R03">不<hi rend="small">レ</hi>能<hi rend="small">レ</hi>使<hi rend="small">二</hi>方之與<hi rend="small">レ</hi>證相契<hi rend="small">一</hi>焉、依是仲景氏之所<hi rend="small">三</hi>以有<hi rend="small">二</hi>辨</ab>
+<ab xml:id="c012R04" type="column" n="R04">脈證治之書<hi rend="small">一</hi>也、又其所<hi rend="small">下</hi>以有<hi rend="small">二</hi>書策<hi rend="small">一</hi>而巧拙與依<hi rend="small">上</hi>也、夫</ab>
+<ab xml:id="c012R05" type="column" n="R05">察<hi rend="small">二</hi>聲氣色、<hi rend="small">一</hi>眡<hi rend="small">二</hi>其死生<hi rend="small">一</hi>周官所<hi rend="small">レ</hi>命、我技古之道也、故從<hi rend="small">二</hi></ab>
+<ab xml:id="c012R06" type="column" n="R06">事于此<hi rend="small">一</hi>者、以<hi rend="small">レ</hi>知<hi rend="small">三</hi>死者與<hi rend="small">二</hi>不治者<hi rend="small">一</hi>爲<hi rend="small">レ</hi>要、世醫不<hi rend="small">レ</hi>能<hi rend="small">レ</hi>知<hi rend="small">三</hi>死</ab>
+<ab xml:id="c012R07" type="column" n="R07">者與<hi rend="small">二</hi>不治者<hi rend="small">一</hi>汗吐下誤施、取<hi rend="small">二</hi>凶暴之名、<hi rend="small">一</hi>噫仲景氏之</ab>
+<ab xml:id="c012R08" type="column" n="R08">論<hi rend="small">二</hi>死生<hi rend="small">一</hi>也、詳悉無<hi rend="small">レ</hi>遺焉、是豈古方之罪也乎、今觀<hi rend="small">二</hi>其</ab>
+<ab xml:id="c012R09" type="column" n="R09">人、<hi rend="small">一</hi>未<hi rend="small">レ</hi>診之前、已印<hi rend="small">二</hi>定方藥於胸臆、<hi rend="small">一</hi>莫<hi rend="small">レ</hi>不<hi rend="small">三</hi>偷揚以稱<hi rend="small">二</hi>經</ab>
+<ab xml:id="c012R10" type="column" n="R10">驗、<hi rend="small">一</hi>逞<hi rend="small">二</hi>其心<hi rend="small">一</hi>胡越一膜、吮<hi rend="small">レ</hi>癰舐<hi rend="small">レ</hi>痔、唯以<hi rend="small">二</hi>人之甘心<hi rend="small">一</hi>爲<hi rend="small">二</hi>己</ab>
+<ab xml:id="c012L01" type="column" n="L01">之奇貨、<hi rend="small">一</hi>病之可<hi rend="small">レ</hi>救與<hi rend="small">レ</hi>否、棄若<hi rend="small">レ</hi>不<hi rend="small">二</hi>相關、<hi rend="small">一</hi>此風一入<hi rend="small">二</hi>醫之</ab>
+<ab xml:id="c012L02" type="column" n="L02">膏肓、<hi rend="small">一</hi>世運一波滔滔然不<hi rend="small">レ</hi>反、仲景氏之道降爲<hi rend="small">二</hi>生活</ab>
+<ab xml:id="c012L03" type="column" n="L03">之道、<hi rend="small">一</hi>古今之變可<hi rend="small">二</hi>以見<hi rend="small">一</hi>焉已</ab>
+<ab xml:id="c012L04" type="column" n="L04">仲景氏雖<hi rend="small">二</hi>入<hi rend="small">レ</hi>神至<hi rend="small">レ</hi>妙之異<hi rend="small">レ</hi>衆、<hi rend="small">一</hi>而其同<hi rend="small">レ</hi>衆者未<hi rend="small">二</hi>嘗不<hi rend="small">一</hi><hi rend="small">レ</hi>待<hi rend="small">二</hi></ab>
+<ab xml:id="c012L05" type="column" n="L05">切脉望色聽聲寫形、<hi rend="small">一</hi>夫四診旣同則死生之決亦等</ab>
+<ab xml:id="c012L06" type="column" n="L06">故誤愼<hi rend="small">二</hi>常識、<hi rend="small">一</hi>法歸<hi rend="small">二</hi>隨證、<hi rend="small">一</hi>分<hi rend="small">二</hi>方虛羸、<hi rend="small">一</hi>殊<hi rend="small">二</hi>治表裏、<hi rend="small">一</hi>至<hi rend="small">二</hi>鄭聲</ab>
+<ab xml:id="c012L07" type="column" n="L07">者<hi rend="small">一</hi>承氣其難、息高之後四逆叵<hi rend="small">レ</hi>回、其爲<hi rend="small">二</hi>不治之證、<hi rend="small">一</hi>我</ab>
+<ab xml:id="c012L08" type="column" n="L08">亦莫<hi rend="small">レ</hi>有<hi rend="small">二</hi>處<hi rend="small">レ</hi>之之方劑、<hi rend="small">一</hi>於<hi rend="small">二</hi>陽明二陰、<hi rend="small">一</hi>特舉<hi rend="small">二</hi>其死候、<hi rend="small">一</hi>所<hi rend="small">三</hi>以</ab>
+<ab xml:id="c012L09" type="column" n="L09">不<hi rend="small">レ</hi>備<hi rend="small">二</hi>之治方<hi rend="small">一</hi>也、夫已雖<hi rend="small">レ</hi>知<hi rend="small">二</hi>其不<hi rend="small">一</hi><hi rend="small">レ</hi>可<hi rend="small">レ</hi>治、而猶有<hi rend="small">下</hi>方劑之</ab>
+<ab xml:id="c012L10" type="column" n="L10">可<hi rend="small">二</hi>以處<hi rend="small">一</hi><hi rend="small">レ</hi>之者、<hi rend="small">上</hi>豈忍<hi rend="small">二</hi>委去<hi rend="small">一</hi><hi rend="small">レ</hi>之乎、是故</ab>
+<pb n="013" facs="https://kokusho.nijl.ac.jp/biblio/300055543/canvas/12"/>
+<ab xml:id="c013R01" type="column" n="R01">於<hi rend="small">二</hi>通脉四逆湯、及白通加猪膽汁湯、<hi rend="small">一</hi>有<hi rend="small">レ</hi>言、曰、服<hi rend="small">レ</hi>湯脉</ab>
+<ab xml:id="c013R02" type="column" n="R02">暴出者死、微續者生、又曰、下利後脉絕、手足厥冷、晬</ab>
+<ab xml:id="c013R03" type="column" n="R03">時脉還、手足溫者生、脉不<hi rend="small">レ</hi>還者死、又曰、下利、手足厥</ab>
+<ab xml:id="c013R04" type="column" n="R04">冷、無<hi rend="small">レ</hi>脉者、灸<hi rend="small">レ</hi>之不<hi rend="small">レ</hi>溫、若脉不<hi rend="small">レ</hi>還反微喘者死、又曰、脉</ab>
+<ab xml:id="c013R05" type="column" n="R05">微、手足厥冷、煩躁、灸<hi rend="small">二</hi>厥陰、<hi rend="small">一</hi>厥不<hi rend="small">レ</hi>還者死、承氣湯曰、脉</ab>
+<ab xml:id="c013R06" type="column" n="R06">弦者生、濇者死、又曰、明日不<hi rend="small">二</hi>大便、<hi rend="small">一</hi>脉反微澀者、裏虛</ab>
+<ab xml:id="c013R07" type="column" n="R07">也、爲<hi rend="small">レ</hi>難<hi rend="small">レ</hi>治、是皆處<hi rend="small">二</hi>方劑、<hi rend="small">一</hi>施<hi rend="small">二</hi>外術、<hi rend="small">一</hi>而後決<hi rend="small">二</hi>死與<hi rend="small">レ</hi>生者<hi rend="small">一</hi>也、</ab>
+<ab xml:id="c013R08" type="column" n="R08">醫其不<hi rend="small">レ</hi>知<hi rend="small">三</hi>生之爲<hi rend="small">レ</hi>生、焉知<hi rend="small">二</hi>死之爲<hi rend="small">一</hi><hi rend="small">レ</hi>死、是以執<hi rend="small">二</hi>刀圭之</ab>
+<ab xml:id="c013R09" type="column" n="R09">間、<hi rend="small">一</hi>誰不<hi rend="small">下</hi>盡<hi rend="small">二</hi>其術<hi rend="small">一</hi>以希<hi rend="small">中</hi>其或生<hi rend="small">上</hi><hi rend="small">レ</hi>之者乎、蓋置<hi rend="small">二</hi>之死地<hi rend="small">一</hi>而</ab>
+<ab xml:id="c013R10" type="column" n="R10">後生者、殆是醫之極效也、咨悉哉傷寒之論也、妄庸</ab>
+<ab xml:id="c013L01" type="column" n="L01">之徒、動輒削<hi rend="small">レ</hi>之、以爲<hi rend="small">レ</hi>非<hi rend="small">二</hi>仲景氏之言、<hi rend="small">一</hi>漫言<hi rend="small">二</hi>死生非<hi rend="small">レ</hi>所</ab>
+<ab xml:id="c013L02" type="column" n="L02">與、<hi rend="small">一</hi>此旣非<hi rend="small">下</hi>先王所<hi rend="small">三</hi>以立<hi rend="small">二</hi>醫之職<hi rend="small">一</hi>之意<hi rend="small">上</hi>且背<hi rend="small">下</hi>仲景氏鑒<hi rend="small">二</hi></ab>
+<ab xml:id="c013L03" type="column" n="L03">識病機<hi rend="small">一</hi>之教<hi rend="small">上</hi>也、要之所<hi rend="small">レ</hi>謂自欺而後欺<hi rend="small">レ</hi>人已、</ab>
+<ab xml:id="c013L04" type="column" n="L04">本邦局方之教久行、傷寒之學不<hi rend="small">レ</hi>講、執<hi rend="small">レ</hi>匕事<hi rend="small">レ</hi>醫者類</ab>
+<ab xml:id="c013L05" type="column" n="L05">皆喜<hi rend="small">レ</hi>溫、而惡<hi rend="small">レ</hi>寒、貴<hi rend="small">レ</hi>補、而賤<hi rend="small">レ</hi>瀉、故押<hi rend="small">二</hi>參耆、<hi rend="small">一</hi>畏<hi rend="small">二</hi>消黃、<hi rend="small">一</hi>睥睨</ab>
+<ab xml:id="c013L06" type="column" n="L06">桂麻、<hi rend="small">二</hi>眩<hi rend="small">二</hi>惑芩連、<hi rend="small">一</hi>歡然用<hi rend="small">レ</hi>之、翕然信<hi rend="small">レ</hi>之、發攻溫清、動輒</ab>
+<ab xml:id="c013L07" type="column" n="L07">愆<hi rend="small">レ</hi>期、古往有<hi rend="small">二</hi>張華、<hi rend="small">一</hi>而不<hi rend="small">レ</hi>道<hi rend="small">二</hi>滋補、<hi rend="small">一</hi>輓近有<hi rend="small">二</hi>李朱、<hi rend="small">一</hi>而不<hi rend="small">レ</hi>道</ab>
+<ab xml:id="c013L08" type="column" n="L08">湧泄、<hi rend="small">一</hi>李朱與<hi rend="small">二</hi>張華<hi rend="small">一</hi>孰良、法言<hi rend="small">二</hi>補瀉、<hi rend="small">一</hi>而藥無<hi rend="small">レ</hi>補、素問所</ab>
+<ab xml:id="c013L09" type="column" n="L09">論、<hi rend="small">一</hi>亦何不<hi rend="small">レ</hi>講乎、夫自<hi rend="small">二</hi>補益之說盛、<hi rend="small">一</hi>吾道陵遲、日益甚</ab>
+<ab xml:id="c013L10" type="column" n="L10">矣、特享元之際、志<hi rend="small">二</hi>于古法<hi rend="small">一</hi>者屢興、而汗吐下之術始</ab>
+<pb n="014" facs="https://kokusho.nijl.ac.jp/biblio/300055543/canvas/13"/>
+<ab xml:id="c014R01" type="column" n="R01">行<hi rend="small">二</hi>於世、<hi rend="small">一</hi>雖<hi rend="small">レ</hi>然知者之難得、其道竟將<hi rend="small">レ</hi>墜<hi rend="small">レ</hi>地矣、今也業<hi rend="small">レ</hi></ab>
+<ab xml:id="c014R02" type="column" n="R02">醫者、不<hi rend="small">レ</hi>患<hi rend="small">二</hi>乎不<hi rend="small">一</hi><hi rend="small">レ</hi>知<hi rend="small">二</hi>表裏上下、<hi rend="small">一</hi>而患<hi rend="small">下</hi>乎誤<hi rend="small">三</hi>識<hi rend="small">二</hi>表裏、<hi rend="small">一</hi>以致<hi rend="small">中</hi></ab>
+<ab xml:id="c014R03" type="column" n="R03">變證百出、莫<hi rend="small">上</hi><hi rend="small">レ</hi>可<hi rend="small">二</hi>名狀、<hi rend="small">一</hi>至<hi rend="small">二</hi>其稍麤者、<hi rend="small">一</hi>則遇<hi rend="small">乙</hi>脉證少有<hi rend="small">レ</hi>異<hi rend="small">甲</hi></ab>
+<ab xml:id="c014R04" type="column" n="R04">於尋常<hi rend="small">一</hi>者、不<hi rend="small">レ</hi>辨<hi rend="small">二</hi>表裏上下妄加<hi rend="small">二</hi>溫補、<hi rend="small">一</hi>升降乖錯、遂有<hi rend="small">下</hi></ab>
+<ab xml:id="c014R05" type="column" n="R05">悶焉而死者、<hi rend="small">上</hi>又至<hi rend="small">二</hi>其最麤且黠者、<hi rend="small">一</hi>務柔<hi rend="small">二</hi>其劑、<hi rend="small">一</hi>庶乎莫<hi rend="small">レ</hi></ab>
+<ab xml:id="c014R06" type="column" n="R06">有<hi rend="small">レ</hi>所<hi rend="small">二</hi>瞑眩、<hi rend="small">一</hi>而其心謂與<hi rend="small">三</hi>其有<hi rend="small">二</hi>殺<hi rend="small">レ</hi>人聲、<hi rend="small">一</hi>寧我藥弗<hi rend="small">レ</hi>靈、將<hi rend="small">レ</hi></ab>
+<ab xml:id="c014R07" type="column" n="R07">效邪我收<hi rend="small">二</hi>其聲譽、<hi rend="small">一</hi>將<hi rend="small">レ</hi>毒邪以嫁<hi rend="small">二</hi>禍于後人、<hi rend="small">一</hi>恬不<hi rend="small">レ</hi>爲<hi rend="small">レ</hi>意、</ab>
+<ab xml:id="c014R08" type="column" n="R08">爲<hi rend="small">レ</hi>醫如<hi rend="small">レ</hi>斯、不<hi rend="small">レ</hi>死何爲、此無<hi rend="small">レ</hi>他、補元益氣、口實惟務、而</ab>
+<ab xml:id="c014R09" type="column" n="R09">陰陽表裏之診、常不<hi rend="small">レ</hi>識<hi rend="small">レ</hi>此也、噫人凶教弛、雖<hi rend="small">レ</hi>欲<hi rend="small">レ</hi>正<hi rend="small">レ</hi>之、<hi rend="small">一</hi></ab>
+<ab xml:id="c014R10" type="column" n="R10">未<hi rend="small">レ</hi>由而已、有志之士、何不<hi rend="small">三</hi>深致<hi rend="small">二</hi>思于此<hi rend="small">一</hi>哉、夫自<hi rend="small">二</hi>宋局</ab>
+<ab xml:id="c014L01" type="column" n="L01">方行、<hi rend="small">一</hi>而元明以來醫家者流、皆從<hi rend="small">二</hi>事於斯、<hi rend="small">一</hi>曾無<hi rend="small">下</hi>拔<hi rend="small">二</hi>出</ab>
+<ab xml:id="c014L02" type="column" n="L02">其範圍、<hi rend="small">一</hi>別講<hi rend="small">二</hi>傷寒之道<hi rend="small">一</hi>者、<hi rend="small">上</hi>偶有<hi rend="small">下</hi>行<hi rend="small">二</hi>其術<hi rend="small">一</hi>者、<hi rend="small">上</hi>非<hi rend="small">二</hi>阿諛之</ab>
+<ab xml:id="c014L03" type="column" n="L03">徒、<hi rend="small">一</hi>則暴虎之輩、而不<hi rend="small">レ</hi>能<hi rend="small">レ</hi>白<hi rend="small">下</hi>古方新病不<hi rend="small">二</hi>相能<hi rend="small">一</hi>之毀、<hi rend="small">上</hi>遂</ab>
+<ab xml:id="c014L04" type="column" n="L04">至<hi rend="small">レ</hi>使<hi rend="small">二</hi>病者不<hi rend="small">レ</hi>懼<hi rend="small">レ</hi>病、而畏<hi rend="small">レ</hi>藥如<hi rend="small">二</hi>蛇蝎、<hi rend="small">一</hi>是將古醫方之弊</ab>
+<ab xml:id="c014L05" type="column" n="L05">邪、抑亦行<hi rend="small">レ</hi>術者之誤哉、不<hi rend="small">レ</hi>可<hi rend="small">二</hi>以不<hi rend="small">一</hi><hi rend="small">レ</hi>辨焉</ab>
+<ab xml:id="c014L06" type="column" n="L06">世以<hi rend="small">二</hi>汗吐下<hi rend="small">一</hi>爲<hi rend="small">二</hi>古之治法、<hi rend="small">一</hi>其說曰、張長沙者天下之</ab>
+<ab xml:id="c014L07" type="column" n="L07">善<hi rend="small">レ</hi>醫者也、不<hi rend="small">レ</hi>以<hi rend="small">二</hi>汗吐下之劑、<hi rend="small">一</hi>則不<hi rend="small">レ</hi>能<hi rend="small">二</hi>起<hi rend="small">レ</hi>痾救<hi rend="small">一</hi><hi rend="small">レ</hi>斃也、至<hi rend="small">二</hi></ab>
+<ab xml:id="c014L08" type="column" n="L08">其銳意者、<hi rend="small">一</hi>則汗吐下齊行、是執<hi rend="small">レ</hi>方不<hi rend="small">レ</hi>執<hi rend="small">レ</hi>法之弊也、夫</ab>
+<ab xml:id="c014L09" type="column" n="L09">病高者、因而越<hi rend="small">レ</hi>之、下者、引而竭<hi rend="small">レ</hi>之、在<hi rend="small">レ</hi>皮者、汗而發<hi rend="small">レ</hi>之、</ab>
+<ab xml:id="c014L10" type="column" n="L10">古今外<hi rend="small">レ</hi>此而莫<hi rend="small">レ</hi>有<hi rend="small">二</hi>治之道、<hi rend="small">一</hi>故邪填<hi rend="small">二</hi>于上<hi rend="small">一</hi>者、仲景氏以<hi rend="small">二</hi></ab>
+<pb n="015" facs="https://kokusho.nijl.ac.jp/biblio/300055543/canvas/14"/>
+<ab xml:id="c015R01" type="column" n="R01">瓜蔕爲<hi rend="small">レ</hi>主、李明之亦用<hi rend="small">レ</hi>之、蓋高者越<hi rend="small">レ</hi>之之意也、下利</ab>
+<ab xml:id="c015R02" type="column" n="R02">腹痛、仲景氏以<hi rend="small">二</hi>承氣<hi rend="small">一</hi>爲<hi rend="small">レ</hi>主、朱震亨亦用<hi rend="small">レ</hi>之、蓋下者引</ab>
+<ab xml:id="c015R03" type="column" n="R03">竭<hi rend="small">レ</hi>之之意也、頭痛發熱、後世亦用<hi rend="small">二</hi>桂麻、<hi rend="small">一</hi>蓋在<hi rend="small">レ</hi>皮者汗</ab>
+<ab xml:id="c015R04" type="column" n="R04">而發<hi rend="small">レ</hi>之之意也、是故、仲景氏辨<hi rend="small">二</hi>胃氣及上二焦、<hi rend="small">一</hi>以爲<hi rend="small">下</hi></ab>
+<ab xml:id="c015R05" type="column" n="R05">行<hi rend="small">二</hi>三法<hi rend="small">一</hi>之大表<hi rend="small">上</hi>也、苟不<hi rend="small">レ</hi>辨<hi rend="small">二</hi>其部位<hi rend="small">一</hi>施<hi rend="small">レ</hi>之、則嚮之壽民</ab>
+<ab xml:id="c015R06" type="column" n="R06">今不<hi rend="small">レ</hi>爲<hi rend="small">二</hi>殤子<hi rend="small">一</hi>者幾希矣、故仲景氏復辨<hi rend="small">三</hi>諸可不可與<hi rend="small">二</hi></ab>
+<ab xml:id="c015R07" type="column" n="R07">服法<hi rend="small">一</hi>使<hi rend="small">二</hi>方劑中<hi rend="small">一</hi>其肯綮、豈可<hi rend="small">レ</hi>不<hi rend="small">レ</hi>式乎、今之業<hi rend="small">レ</hi>醫者、不<hi rend="small">レ</hi></ab>
+<ab xml:id="c015R08" type="column" n="R08">式<hi rend="small">二</hi>仲景氏之規則、<hi rend="small">一</hi>而襲<hi rend="small">二</hi>晚近之經驗、<hi rend="small">一</hi>見<hi rend="small">三</hi>百藥各有<hi rend="small">二</hi><hi rend="small">レ</hi>治、</ab>
+<ab xml:id="c015R09" type="column" n="R09">而不<hi rend="small">レ</hi>慮<hi rend="small">二</hi>衆方俱有<hi rend="small">一</hi><hi rend="small">レ</hi>法、或曰、汗下我家法也、徒能<hi rend="small">二</hi>汗下<hi rend="small">一</hi></ab>
+<ab xml:id="c015R10" type="column" n="R10">不<hi rend="small">レ</hi>能<hi rend="small">レ</hi>吐、其於能不亦難乎、或曰吐法我祖傳也、一知<hi rend="small">二</hi></ab>
+<ab xml:id="c015L01" type="column" n="L01">可<hi rend="small">レ</hi>吐之病、<hi rend="small">一</hi>不<hi rend="small">レ</hi>知<hi rend="small">下</hi>可<hi rend="small">二</hi>汗下<hi rend="small">一</hi>之病<hi rend="small">上</hi>其於<hi rend="small">レ</hi>知不<hi rend="small">二</hi>亦危<hi rend="small">一</hi>乎、宋人</ab>
+<ab xml:id="c015L02" type="column" n="L02">旣有<hi rend="small">二</hi>斗火盤氷之誚、<hi rend="small">一</hi>噫道之難<hi rend="small">レ</hi>衷治之不<hi rend="small">レ</hi>偏振<hi rend="small">レ</hi>古而</ab>
+<ab xml:id="c015L03" type="column" n="L03">然、夫本論之爲<hi rend="small">レ</hi>法也、吐自吐、汗自汗、下自下、各隨<hi rend="small">二</hi>其</ab>
+<ab xml:id="c015L04" type="column" n="L04">部位、<hi rend="small">一</hi>善觀<hi rend="small">三</hi>證之所<hi rend="small">レ</hi>射、與<hi rend="small">二</hi>方之所<hi rend="small">一</hi><hi rend="small">レ</hi>映、其光不<hi rend="small">レ</hi>遷者、而施<hi rend="small">レ</hi></ab>
+<ab xml:id="c015L05" type="column" n="L05">之耳、安得<hi rend="small">二</hi>三法齊行<hi rend="small">一</hi>乎、其不<hi rend="small">レ</hi>知<hi rend="small">丙</hi>所<hi rend="small">レ</hi>謂古醫方者非<hi rend="small">下</hi>用<hi rend="small">二</hi></ab>
+<ab xml:id="c015L06" type="column" n="L06">汗吐下之古方<hi rend="small">一</hi>之謂<hi rend="small">上</hi>而在<hi rend="small">乙</hi>所<hi rend="small">三</hi>以用<hi rend="small">二</hi>汗吐下之古方<hi rend="small">一</hi>之</ab>
+<ab xml:id="c015L07" type="column" n="L07">謂<hi rend="small">甲</hi>也眞可<hi rend="small">レ</hi>哀哉</ab>
+<ab xml:id="c015L08" type="column" n="L08">後世諸家之於<hi rend="small">二</hi>汗吐下、<hi rend="small">一</hi>有<hi rend="small">レ</hi>方而無<hi rend="small">レ</hi>法、不<hi rend="small">レ</hi>知<hi rend="small">レ</hi>所<hi rend="small">二</hi>適從、<hi rend="small">一</hi>千</ab>
+<ab xml:id="c015L09" type="column" n="L09">古獨有<hi rend="small">二</hi>仲景氏之言在、<hi rend="small">一</hi>明如<hi rend="small">レ</hi>觀<hi rend="small">レ</hi>火、學者何以不<hi rend="small">レ</hi>察焉、</ab>
+<ab xml:id="c015L10" type="column" n="L10">夫目不<hi rend="small">レ</hi>知<hi rend="small">二</hi>一丁<hi rend="small">一</hi>者、猶龍<hi rend="small">二</hi>斷于一方、<hi rend="small">一</hi>日誤<hi rend="small">二</hi>橫目不<hi rend="small">一</hi><hi rend="small">レ</hi>尠、故</ab>
+<pb n="016" facs="https://kokusho.nijl.ac.jp/biblio/300055543/canvas/15"/>
+<ab xml:id="c016R01" type="column" n="R01">仲景氏之立<hi rend="small">レ</hi>法、垂<hi rend="small">レ</hi>戒、諄諄乎、唯恐有<hi rend="small">レ</hi>所<hi rend="small">レ</hi>不<hi rend="small">レ</hi>至矣、姑論<hi rend="small">二</hi></ab>
+<ab xml:id="c016R02" type="column" n="R02">其一二<hi rend="small">一</hi>焉、麻黃湯、大靑龍湯、所<hi rend="small">レ</hi>謂發汗劑之最劇者</ab>
+<ab xml:id="c016R03" type="column" n="R03">也、然其法曰、取<hi rend="small">二</hi>微似汗、<hi rend="small">一</hi>而不<hi rend="small">レ</hi>謂<hi rend="small">二</hi>大發汗<hi rend="small">一</hi>矣、桂枝湯曰、</ab>
+<ab xml:id="c016R04" type="column" n="R04">微似有<hi rend="small">レ</hi>汗者益佳也、是謂<hi rend="small">二</hi>肌表纔潤<hi rend="small">一</hi>耳、彼云<hi rend="small">レ</hi>取、此不<hi rend="small">レ</hi></ab>
+<ab xml:id="c016R05" type="column" n="R05">云<hi rend="small">レ</hi>取、是爲<hi rend="small">二</hi>桂枝麻黃之別<hi rend="small">一</hi>也、其戒<hi rend="small">二</hi>發汗<hi rend="small">一</hi>也、曰汗多亡<hi rend="small">レ</hi></ab>
+<ab xml:id="c016R06" type="column" n="R06">陽、遂虛、曰不<hi rend="small">レ</hi>可<hi rend="small">レ</hi>令<hi rend="small">レ</hi>如<hi rend="small">二</hi>水流漓、<hi rend="small">一</hi>病必不<hi rend="small">レ</hi>除、其不<hi rend="small">レ</hi>欲<hi rend="small">二</hi>大發</ab>
+<ab xml:id="c016R07" type="column" n="R07">之意、<hi rend="small">一</hi>昭昭乎明矣、後人不<hi rend="small">レ</hi>察<hi rend="small">レ</hi>之、自<hi rend="small">レ</hi>我立<hi rend="small">レ</hi>法、倒行逆施、</ab>
+<ab xml:id="c016R08" type="column" n="R08">動至<hi rend="small">下</hi>若<hi rend="small">二</hi>桃葉蒸<hi rend="small">一</hi>促<hi rend="small">中</hi>命期<hi rend="small">上</hi>而止、可<hi rend="small">レ</hi>不<hi rend="small">レ</hi>愼乎、如<hi rend="small">二</hi>吐法、<hi rend="small">一</hi>瓜蔕</ab>
+<ab xml:id="c016R09" type="column" n="R09">散曰、溫頓服<hi rend="small">レ</hi>之、其爲<hi rend="small">二</hi>急攻<hi rend="small">一</hi>可<hi rend="small">レ</hi>知也、如<hi rend="small">二</hi>梔子豉湯、<hi rend="small">一</hi>唯曰</ab>
+<ab xml:id="c016R10" type="column" n="R10">溫進<hi rend="small">二</hi>一升、<hi rend="small">一</hi>而不<hi rend="small">レ</hi>云<hi rend="small">レ</hi>頓、其不<hi rend="small">二</hi>急攻<hi rend="small">一</hi>亦可<hi rend="small">レ</hi>知也、此云得<hi rend="small">レ</hi>吐、</ab>
+<ab xml:id="c016L01" type="column" n="L01">彼云快吐、其輕重亦復可<hi rend="small">二</hi>推知<hi rend="small">一</hi>矣、仲景氏之論一字</ab>
+<ab xml:id="c016L02" type="column" n="L02">不<hi rend="small">レ</hi>苟、言言句句、法戒從存如<hi rend="small">レ</hi>斯也、故其論<hi rend="small">二</hi>下劑<hi rend="small">一</hi>也、大</ab>
+<ab xml:id="c016L03" type="column" n="L03">承氣湯曰、煮取<hi rend="small">二</hi>二升、<hi rend="small">一</hi>分溫再服、即一服用<hi rend="small">二</hi>一升、<hi rend="small">一</hi>以急</ab>
+<ab xml:id="c016L04" type="column" n="L04">下<hi rend="small">レ</hi>之也、小承氣湯曰、煮取<hi rend="small">二</hi>一升二合、<hi rend="small">一</hi>分溫二服、即一</ab>
+<ab xml:id="c016L05" type="column" n="L05">服六合、比<hi rend="small">二</hi>諸大承氣湯<hi rend="small">一</hi>稍緩也、故其戒曰、微和<hi rend="small">二</hi>胃氣、<hi rend="small">一</hi></ab>
+<ab xml:id="c016L06" type="column" n="L06">勿<hi rend="small">レ</hi>令<hi rend="small">二</hi>大泄下、<hi rend="small">一</hi>又曰、陽明病、潮熱、大便微鞕者、可<hi rend="small">レ</hi>與<hi rend="small">二</hi>大</ab>
+<ab xml:id="c016L07" type="column" n="L07">承氣湯、<hi rend="small">一</hi>不<hi rend="small">レ</hi>鞕者不<hi rend="small">レ</hi>與<hi rend="small">レ</hi>之、若不大便六七日、恐有<hi rend="small">二</hi>燥屎、</ab>
+<ab xml:id="c016L08" type="column" n="L08">欲<hi rend="small">レ</hi>知<hi rend="small">レ</hi>之法、少與<hi rend="small">二</hi>小承氣湯、<hi rend="small">一</hi>湯入腹中、轉矢氣者、此有<hi rend="small">二</hi></ab>
+<ab xml:id="c016L09" type="column" n="L09">燥屎、<hi rend="small">一</hi>乃可<hi rend="small">レ</hi>攻<hi rend="small">レ</hi>之、若不<hi rend="small">二</hi>轉矢氣<hi rend="small">一</hi>者、但初頭鞕、後必溏、不<hi rend="small">レ</hi></ab>
+<ab xml:id="c016L10" type="column" n="L10">可<hi rend="small">レ</hi>攻<hi rend="small">レ</hi>之、是皆戒<hi rend="small">二</hi>其妄下<hi rend="small">一</hi>者也、桃核承氣湯曰、煮取<hi rend="small">二</hi>二</ab>
+<pb n="017" facs="https://kokusho.nijl.ac.jp/biblio/300055543/canvas/16"/>
+<ab xml:id="c017R01" type="column" n="R01">升半、<hi rend="small">一</hi>溫服<hi rend="small">二</hi>五合、<hi rend="small">一</hi>即一服五合、比<hi rend="small">二</hi>諸小承氣湯、<hi rend="small">一</hi>又減<hi rend="small">二</hi>一</ab>
+<ab xml:id="c017R02" type="column" n="R02">合、<hi rend="small">一</hi>其攻最緩可<hi rend="small">レ</hi>見也、故曰當<hi rend="small">二</hi>微利<hi rend="small">一</hi>已、至<hi rend="small">三</hi>于調胃承氣</ab>
+<ab xml:id="c017R03" type="column" n="R03">湯<hi rend="small">一</hi>則曰、少與、曰少少溫服、蓋調<hi rend="small">二</hi>和胃氣之劑、<hi rend="small">一</hi>而固不<hi rend="small">レ</hi></ab>
+<ab xml:id="c017R04" type="column" n="R04">同<hi rend="small">二</hi>于諸承氣之攻下<hi rend="small">一</hi>矣、是爲<hi rend="small">二</hi>下劑之法<hi rend="small">一</hi>也、此特服法</ab>
+<ab xml:id="c017R05" type="column" n="R05">已、若<hi rend="small">二</hi>夫三法之用捨禁宜、<hi rend="small">一</hi>本論說<hi rend="small">レ</hi>之諄諄、至矣盡矣、</ab>
+<ab xml:id="c017R06" type="column" n="R06">後世不<hi rend="small">レ</hi>察<hi rend="small">レ</hi>之、怯者畏如<hi rend="small">レ</hi>虎、勇者侮如<hi rend="small">レ</hi>羊、各譸<hi rend="small">二</hi>張管蠡、<hi rend="small">一</hi></ab>
+<ab xml:id="c017R07" type="column" n="R07">以幻<hi rend="small">二</hi>惑羣小、<hi rend="small">一</hi>若<hi rend="small">二</hi>薛立齋張子和徒、<hi rend="small">一</hi>洶洶乎皆是也、學</ab>
+<ab xml:id="c017R08" type="column" n="R08">者苟律<hi rend="small">二</hi>仲景氏之法、<hi rend="small">一</hi>不<hi rend="small">レ</hi>泥<hi rend="small">二</hi>攻擊、<hi rend="small">一</hi>則雖<hi rend="small">乙</hi>一執<hi rend="small">二</hi>古方、<hi rend="small">一</hi>而出<hi rend="small">下</hi></ab>
+<ab xml:id="c017R09" type="column" n="R09">於專奉<hi rend="small">二</hi>元明諸家<hi rend="small">一</hi>拘<hi rend="small">二</hi>于溫補<hi rend="small">一</hi>者上、<hi rend="small">上</hi>縱奉<hi rend="small">二</hi>元明諸家、<hi rend="small">一</hi>而</ab>
+<ab xml:id="c017R10" type="column" n="R10">能廢<hi rend="small">二</hi>五運六氣、<hi rend="small">一</hi>不<hi rend="small">レ</hi>膠<hi rend="small">二</hi>溫補、<hi rend="small">一</hi>則亦出<hi rend="small">下</hi>於專執<hi rend="small">二</hi>古方<hi rend="small">一</hi>局<hi rend="small">二</hi>于</ab>
+<ab xml:id="c017L01" type="column" n="L01">攻擊<hi rend="small">一</hi>者上<hi rend="small">上</hi>也、故汗吐下之於<hi rend="small">レ</hi>法、豈翅古方乎哉、雖<hi rend="small">レ</hi>若<hi rend="small">下</hi></ab>
+<ab xml:id="c017L02" type="column" n="L02">後世解肌三抑之於<hi rend="small">二</hi>發汗、<hi rend="small">一</hi>茶調獨聖之於<hi rend="small">レ</hi>吐、三化神</ab>
+<ab xml:id="c017L03" type="column" n="L03">祐之於<hi rend="small">レ</hi>下、亦當<hi rend="small">レ</hi>取<hi rend="small">二</hi>法于此、<hi rend="small">一</hi>不<hi rend="small">レ</hi>然則猶<hi rend="small">二</hi>無星之秤、<hi rend="small">一</hi>莫<hi rend="small">レ</hi>知<hi rend="small">レ</hi></ab>
+<ab xml:id="c017L04" type="column" n="L04">所<hi rend="small">二</hi>輕重<hi rend="small">一</hi>焉</ab>
+<ab xml:id="c017L05" type="column" n="L05">治<hi rend="small">レ</hi>病之法、古有<hi rend="small">二</hi>湯液、醴灑、鑱石、撟引、案杌、毒熨之數</ab>
+<ab xml:id="c017L06" type="column" n="L06">者、<hi rend="small">一</hi>而毒藥攻<hi rend="small">二</hi>其內、<hi rend="small">一</hi>鍼灸治<hi rend="small">二</hi>其外、<hi rend="small">一</hi>此三者乃其大者已、</ab>
+<ab xml:id="c017L07" type="column" n="L07">然人之不<hi rend="small">レ</hi>省<hi rend="small">二</hi>未達、<hi rend="small">一</hi>或惡<hi rend="small">レ</hi>熱、或恐<hi rend="small">レ</hi>疼、惟補湯滋液之嘗、</ab>
+<ab xml:id="c017L08" type="column" n="L08">而驕恣不<hi rend="small">レ</hi>論<hi rend="small">二</hi>於理、<hi rend="small">一</hi>是以方劑盛行而鍼灸若存若<hi rend="small">レ</hi>亡、</ab>
+<ab xml:id="c017L09" type="column" n="L09">蓋此三者、各有<hi rend="small">二</hi>其用、<hi rend="small">一</hi>鍼之所<hi rend="small">レ</hi>不<hi rend="small">レ</hi>宜、灸之所<hi rend="small">レ</hi>宜、灸之所<hi rend="small">レ</hi></ab>
+<ab xml:id="c017L10" type="column" n="L10">不<hi rend="small">レ</hi>宜、藥之所<hi rend="small">レ</hi>宜、玉函有<hi rend="small">二</hi>其論存<hi rend="small">一</hi>焉、豈可<hi rend="small">二</hi>偏廢<hi rend="small">一</hi>哉、非<hi rend="small">下</hi>必</ab>
+<pb n="018" facs="https://kokusho.nijl.ac.jp/biblio/300055543/canvas/17"/>
+<ab xml:id="c018R01" type="column" n="R01">鍼灸宜<hi rend="small">二</hi>於古、<hi rend="small">一</hi>而不<hi rend="small">上</hi><hi rend="small">レ</hi>宜<hi rend="small">二</hi>於今、<hi rend="small">一</hi>抑不<hi rend="small">二</hi>善用、<hi rend="small">一</hi>而不<hi rend="small">レ</hi>用也、近世</ab>
+<ab xml:id="c018R02" type="column" n="R02">良山先生、盛唱<hi rend="small">二</hi>艾灸、<hi rend="small">一</hi>人稍知<hi rend="small">二</hi>其驗、<hi rend="small">一</hi>古人曰、藥不<hi rend="small">二</hi>鍼灸<hi rend="small">一</hi></ab>
+<ab xml:id="c018R03" type="column" n="R03">非<hi rend="small">二</hi>良醫、<hi rend="small">一</hi>良山先生實良醫哉、仲景氏之爲<hi rend="small">レ</hi>醫、固假以</ab>
+<ab xml:id="c018R04" type="column" n="R04">爲<hi rend="small">二</hi>一具、<hi rend="small">一</hi>隨<hi rend="small">二</hi>其實<hi rend="small">一</hi>而瀉<hi rend="small">レ</hi>之、溫<hi rend="small">二</hi>其上<hi rend="small">一</hi>而灸<hi rend="small">レ</hi>之、而耳、腫核起</ab>
+<ab xml:id="c018R05" type="column" n="R05">或時洩<hi rend="small">レ</hi>邪以取<hi rend="small">二</hi>小差、<hi rend="small">一</hi>未<hi rend="small">下</hi>必拘<hi rend="small">二</hi>其處<hi rend="small">一</hi>專用<hi rend="small">上</hi>也、夫醫之於<hi rend="small">レ</hi></ab>
+<ab xml:id="c018R06" type="column" n="R06">術、不<hi rend="small">二</hi>翅鍼灸、<hi rend="small">一</hi>盧扁指<hi rend="small">二</hi>豎子、<hi rend="small">一</hi>華佗刳<hi rend="small">二</hi>腸腑、<hi rend="small">一</hi>白玉蟾呵<hi rend="small">レ</hi>腎</ab>
+<ab xml:id="c018R07" type="column" n="R07">癧、<hi rend="small">一</hi>藥餌云乎哉、鍼灸云乎哉</ab>
+<ab xml:id="c018R08" type="column" n="R08">我之爲<hi rend="small">レ</hi>術也、周漢遺法、仲景氏載<hi rend="small">二</hi>之簡策、<hi rend="small">一</hi>陰陽之則</ab>
+<ab xml:id="c018R09" type="column" n="R09">鼎<hi rend="small">二</hi>峙於前、<hi rend="small">一</hi>汗吐下之劑、森<hi rend="small">二</hi>列於後、<hi rend="small">一</hi>大經大法如<hi rend="small">レ</hi>揭<hi rend="small">二</hi>日</ab>
+<ab xml:id="c018R10" type="column" n="R10">月、<hi rend="small">一</hi>加<hi rend="small">レ</hi>之有<hi rend="small">二</hi>孫王二氏之書、<hi rend="small">一</hi>晉唐名醫、方法收載無<hi rend="small">レ</hi>遺、</ab>
+<ab xml:id="c018L01" type="column" n="L01">吾技之備、不<hi rend="small">レ</hi>可<hi rend="small">二</hi>以尚<hi rend="small">一</hi>焉、苟處<hi rend="small">二</hi>仲景氏所<hi rend="small">レ</hi>處、而治<hi rend="small">二</hi>仲景</ab>
+<ab xml:id="c018L02" type="column" n="L02">氏所<hi rend="small">上</hi><hi rend="small">レ</hi>治、即仲景氏焉耳、予將何辨邪、然而至<hi rend="small">二</hi>臨<hi rend="small">レ</hi>變救<hi rend="small">レ</hi></ab>
+<ab xml:id="c018L03" type="column" n="L03">危、<hi rend="small">一</hi>則或失<hi rend="small">二</hi>機會、<hi rend="small">一</hi>以費<hi rend="small">レ</hi>人、是非<hi rend="small">二</hi>讀<hi rend="small">レ</hi>書處<hi rend="small">レ</hi>治之難、<hi rend="small">一</hi>而辨<hi rend="small">レ</hi>證</ab>
+<ab xml:id="c018L04" type="column" n="L04">應、事、之、難、也、是以不<hi rend="small">レ</hi>無<hi rend="small">二</hi>精粗之分、<hi rend="small">一</hi>其目凡三焉、曰、節</ab>
+<ab xml:id="c018L05" type="column" n="L05">曰、時、曰機、是也、病有<hi rend="small">二</hi>緩急微劇、藥有<hi rend="small">二</hi>大小多寡、<hi rend="small">一</hi>藥與</ab>
+<ab xml:id="c018L06" type="column" n="L06">病須<hi rend="small">レ</hi>要<hi rend="small">二</hi>適當、<hi rend="small">一</hi>病之緩且微、而藥之太多乃過、以害<hi rend="small">二</hi>精</ab>
+<ab xml:id="c018L07" type="column" n="L07">氣、<hi rend="small">一</hi>病之急且劇、而藥之小寡或不<hi rend="small">レ</hi>及、以實<hi rend="small">二</hi>邪氣、<hi rend="small">一</hi>其過</ab>
+<ab xml:id="c018L08" type="column" n="L08">與<hi rend="small">二</hi>不及<hi rend="small">一</hi>費<hi rend="small">レ</hi>人則一矣、桂枝湯曰、若一服汗出病差、停<hi rend="small">二</hi></ab>
+<ab xml:id="c018L09" type="column" n="L09">後服<hi rend="small">一</hi>不<hi rend="small">二</hi>必盡<hi rend="small">一</hi><hi rend="small">レ</hi>劑、論<hi rend="small">二</hi>其過<hi rend="small">一</hi>曰、發汗遂漏不<hi rend="small">レ</hi>止、其人惡風、</ab>
+<ab xml:id="c018L10" type="column" n="L10">小便難、四支微急、難<hi rend="small">二</hi>以屈伸、<hi rend="small">一</hi>大靑龍湯曰、一服汗者</ab>
+<pb n="019" facs="https://kokusho.nijl.ac.jp/biblio/300055543/canvas/18"/>
+<ab xml:id="c019R01" type="column" n="R01">停<hi rend="small">二</hi>後服、<hi rend="small">一</hi>論<hi rend="small">二</hi>其過<hi rend="small">一</hi>曰、發汗過多、其人<unclear>叉</unclear>手自冒<hi rend="small">レ</hi>心、心下</ab>
+<ab xml:id="c019R02" type="column" n="R02">悸欲<hi rend="small">レ</hi>得<hi rend="small">レ</hi>按、舉<hi rend="small">二</hi>其誤<hi rend="small">一</hi>曰、得<hi rend="small">レ</hi>之便厥、又曰服<hi rend="small">レ</hi>之則厥逆筋</ab>
+<ab xml:id="c019R03" type="column" n="R03">惕肉瞤、此其重發汗復加<hi rend="small">二</hi>燒鍼<hi rend="small">一</hi>者之所<hi rend="small">二</hi>以及<hi rend="small">二</hi>于四逆</ab>
+<ab xml:id="c019R04" type="column" n="R04">湯<hi rend="small">一</hi>也、又論<hi rend="small">二</hi>其不及<hi rend="small">一</hi>曰、初服<hi rend="small">二</hi>桂枝湯<hi rend="small">一</hi>反煩不<hi rend="small">レ</hi>解、又曰、發</ab>
+<ab xml:id="c019R05" type="column" n="R05">汗解半日許、復煩、脉浮數者、可<hi rend="small">二</hi>更發汗、<hi rend="small">一</hi>大承氣湯曰、</ab>
+<ab xml:id="c019R06" type="column" n="R06">下<hi rend="small">レ</hi>之後、六七日、不<hi rend="small">二</hi>大便、<hi rend="small">一</hi>煩不<hi rend="small">レ</hi>解、腹滿痛、又曰腹滿不<hi rend="small">レ</hi></ab>
+<ab xml:id="c019R07" type="column" n="R07">減、減不<hi rend="small">レ</hi>足<hi rend="small">レ</hi>言、是亦過不及之別也、小承氣湯曰、初服<hi rend="small">レ</hi></ab>
+<ab xml:id="c019R08" type="column" n="R08">湯、當<hi rend="small">二</hi>更衣、<hi rend="small">一</hi>不<hi rend="small">レ</hi>爾者盡飮<hi rend="small">レ</hi>之、又曰、微和<hi rend="small">二</hi>胃氣、<hi rend="small">一</hi>勿<hi rend="small">レ</hi>令<hi rend="small">二</hi>大泄</ab>
+<ab xml:id="c019R09" type="column" n="R09">下、<hi rend="small">一</hi>大承氣湯曰、得<hi rend="small">レ</hi>下餘勿<hi rend="small">レ</hi>服、梔子豉湯曰、得<hi rend="small">レ</hi>吐者止<hi rend="small">二</hi></ab>
+<ab xml:id="c019R10" type="column" n="R10">後服、<hi rend="small">一</hi>瓜蔕散曰、得<hi rend="small">二</hi>快吐<hi rend="small">一</hi>乃止、白散曰、強人半錢、羸者</ab>
+<ab xml:id="c019L01" type="column" n="L01">減<hi rend="small">レ</hi>之、十棗湯曰、強人服<hi rend="small">二</hi>一錢匕、<hi rend="small">一</hi>羸人服<hi rend="small">二</hi>半錢、<hi rend="small">一</hi>四逆湯</ab>
+<ab xml:id="c019L02" type="column" n="L02">曰、強人可<hi rend="small">二</hi>大附子一枚乾薑三兩、<hi rend="small">一</hi>此皆節之所<hi rend="small">レ</hi>中也、</ab>
+<ab xml:id="c019L03" type="column" n="L03">當<hi rend="small">下</hi>識<hi rend="small">二</hi>之于茲<hi rend="small">一</hi>而不<hi rend="small">上</hi><hi rend="small">レ</hi>愆、是之謂<hi rend="small">二</hi>能執<hi rend="small">一</hi><hi rend="small">レ</hi>術也、執<hi rend="small">二</hi>古之術、<hi rend="small">一</hi>而</ab>
+<ab xml:id="c019L04" type="column" n="L04">體<hi rend="small">二</hi>今之病、<hi rend="small">一</hi>發汗吐下苟中<hi rend="small">レ</hi>節、則知<hi rend="small">二</hi>仲景氏之不<hi rend="small">一</hi><hi rend="small">レ</hi>欺<hi rend="small">レ</hi>我<hi rend="small">レ</hi></ab>
+<ab xml:id="c019L05" type="column" n="L05">惑<hi rend="small">一</hi>古今之無<hi rend="small">二</hi><hi rend="small">レ</hi>惑也、論曰、先<hi rend="small">二</hi>其時發汗則愈、又曰須<hi rend="small">二</hi>小</ab>
+<ab xml:id="c019L06" type="column" n="L06">便利屎定鞕乃可<hi rend="small">レ</hi>攻<hi rend="small">レ</hi>之、<hi rend="small">一</hi>孟子曰、雖<hi rend="small">レ</hi>有<hi rend="small">二</hi>鎡基、<hi rend="small">一</hi>不<hi rend="small">レ</hi>如<hi rend="small">レ</hi>待<hi rend="small">レ</hi>時、</ab>
+<ab xml:id="c019L07" type="column" n="L07">此時之所<hi rend="small">三</hi>以不<hi rend="small">レ</hi>可<hi rend="small">レ</hi>不<hi rend="small">レ</hi>察也、書曰、惟時惟幾、凡事皆有<hi rend="small">レ</hi></ab>
+<ab xml:id="c019L08" type="column" n="L08">機、醫爲<hi rend="small">レ</hi>甚焉、論曰、服<hi rend="small">二</hi>柴胡湯、<hi rend="small">一</hi>已渴者屬<hi rend="small">二</hi>陽明<hi rend="small">一</hi>也、以<hi rend="small">レ</hi>法</ab>
+<ab xml:id="c019L09" type="column" n="L09">治<hi rend="small">レ</hi>之、又曰、得<hi rend="small">レ</hi>湯反劇者、屬<hi rend="small">二</hi>上焦<hi rend="small">一</hi>也、其他曰<hi rend="small">二</hi>急溫<hi rend="small">レ</hi>之、曰<hi rend="small">二</hi></ab>
+<ab xml:id="c019L10" type="column" n="L10">急下<hi rend="small">レ</hi>之、先溫<hi rend="small">二</hi>其裏、<hi rend="small">一</hi>乃發<hi rend="small">二</hi>其表、<hi rend="small">一</hi>先解<hi rend="small">二</hi>其外、<hi rend="small">一</hi>乃攻<hi rend="small">二</hi>其內、<hi rend="small">一</hi>之</ab>
+<pb n="020" facs="https://kokusho.nijl.ac.jp/biblio/300055543/canvas/19"/>
+<ab xml:id="c020R01" type="column" n="R01">類、是謂<hi rend="small">二</hi>參方應機、<hi rend="small">一</hi>夫醫爲<hi rend="small">レ</hi>病所<hi rend="small">レ</hi>先、則雖<hi rend="small">二</hi>劑大攻峻、<hi rend="small">一</hi>其</ab>
+<ab xml:id="c020R02" type="column" n="R02">病不<hi rend="small">レ</hi>能<hi rend="small">レ</hi>制焉、醫先<hi rend="small">二</hi>于病、<hi rend="small">一</hi>則雖<hi rend="small">二</hi>劑小攻不<hi rend="small">一</hi><hi rend="small">レ</hi>峻、其病易<hi rend="small">レ</hi>制</ab>
+<ab xml:id="c020R03" type="column" n="R03">焉、是爲<hi rend="small">二</hi>汗吐下之機<hi rend="small">一</hi>也、然行<hi rend="small">レ</hi>之、不<hi rend="small">レ</hi>以<hi rend="small">二</hi>準與<hi rend="small">二</hi>活、<hi rend="small">一</hi>則會機</ab>
+<ab xml:id="c020R04" type="column" n="R04">不<hi rend="small">レ</hi>能<hi rend="small">レ</hi>起、醫每使<hi rend="small">二</hi>活機<hi rend="small">一</hi>爲<hi rend="small">二</hi>殺機、<hi rend="small">一</hi>實造化不<hi rend="small">レ</hi>容<hi rend="small">二</hi>以無<hi rend="small">一</hi><hi rend="small">レ</hi>鑿者</ab>
+<ab xml:id="c020R05" type="column" n="R05">也、故醫之爲<hi rend="small">レ</hi>業也、取<hi rend="small">二</hi>準則於古書、<hi rend="small">一</hi>而求<hi rend="small">二</hi>活用於今病、<hi rend="small">一</hi></ab>
+<ab xml:id="c020R06" type="column" n="R06">方隨<hi rend="small">レ</hi>證而轉、術臨<hi rend="small">レ</hi>機以變、左顧右盻、逢<hi rend="small">二</hi>其源<hi rend="small">一</hi>則一矣、</ab>
+<ab xml:id="c020R07" type="column" n="R07">此三者明、而知<hi rend="small">二</hi>輕中之危、<hi rend="small">一</hi>而不<hi rend="small">レ</hi>眩<hi rend="small">二</hi>其輕、<hi rend="small">一</hi>察<hi rend="small">二</hi>劇中之易、<hi rend="small">一</hi></ab>
+<ab xml:id="c020R08" type="column" n="R08">而不<hi rend="small">レ</hi>辭<hi rend="small">二</hi>其危、<hi rend="small">一</hi>不<hi rend="small">二</hi>亦精<hi rend="small">一</hi>乎、若存<hi rend="small">レ</hi>心不<hi rend="small">レ</hi>古詭遇自是者、術</ab>
+<ab xml:id="c020R09" type="column" n="R09">必疏、學非<hi rend="small">二</hi>其道、<hi rend="small">一</hi>則業斯謬、不<hi rend="small">二</hi>亦粗<hi rend="small">一</hi>乎、今以<hi rend="small">二</hi>疏與<hi rend="small">一</hi><hi rend="small">レ</hi>粗、而</ab>
+<ab xml:id="c020R10" type="column" n="R10">目<hi rend="small">レ</hi>之則其不<hi rend="small">レ</hi>志者幾希矣、雖<hi rend="small">レ</hi>然仲景氏沒後、辨<hi rend="small">二</hi>此三</ab>
+<ab xml:id="c020L01" type="column" n="L01">者、<hi rend="small">一</hi>尚且不<hi rend="small">レ</hi>可<hi rend="small">レ</hi>得、吾技之窮一至<hi rend="small">二</hi>于斯、<hi rend="small">一</hi>若使<hi rend="small">二</hi>晉唐諸子</ab>
+<ab xml:id="c020L02" type="column" n="L02">見<hi rend="small">一</hi><hi rend="small">レ</hi>之、則可<hi rend="small">レ</hi>不<hi rend="small">二</hi>長大息<hi rend="small">一</hi>哉、</ab>
+<ab xml:id="c020L03" type="column" n="L03">凡病之於<hi rend="small">二</hi>治法、<hi rend="small">一</hi>有<hi rend="small">二</hi>緩急先後之序、<hi rend="small">一</hi>以不<hi rend="small">レ</hi>可<hi rend="small">二</hi>逆施、<hi rend="small">一</hi>苟攪<hi rend="small">レ</hi></ab>
+<ab xml:id="c020L04" type="column" n="L04">之則不<hi rend="small">レ</hi>得<hi rend="small">二</hi>其治<hi rend="small">一</hi>也、金匱首篇、殊論<hi rend="small">二</hi>此義、<hi rend="small">一</hi>故欲<hi rend="small">レ</hi>行<hi rend="small">二</hi>古之</ab>
+<ab xml:id="c020L05" type="column" n="L05">術於今<hi rend="small">一</hi>者、知<hi rend="small">三</hi>治法有<hi rend="small">二</hi>前後、<hi rend="small">一</hi>則思過<hi rend="small">レ</hi>半矣、論曰、傷寒陽</ab>
+<ab xml:id="c020L06" type="column" n="L06">脉澀、陰脉弦、法當腹中急痛、先與<hi rend="small">二</hi>小建中湯、<hi rend="small">一</hi>不<hi rend="small">レ</hi>差者</ab>
+<ab xml:id="c020L07" type="column" n="L07">與<hi rend="small">二</hi>小柴胡湯<hi rend="small">一</hi>主<hi rend="small">レ</hi>之、又曰、大陽病過經十餘日、反二三</ab>
+<ab xml:id="c020L08" type="column" n="L08">下<hi rend="small">レ</hi>之後四五日、柴胡證仍在者、先與<hi rend="small">二</hi>小柴胡湯、<hi rend="small">一</hi>嘔不<hi rend="small">レ</hi></ab>
+<ab xml:id="c020L09" type="column" n="L09">止、心下急、鬱鬱微煩者爲<hi rend="small">レ</hi>未<hi rend="small">レ</hi>解也、與<hi rend="small">二</hi>大柴胡湯<hi rend="small">一</hi>下<hi rend="small">レ</hi>之</ab>
+<ab xml:id="c020L10" type="column" n="L10">則愈、又曰、傷寒十三日不<hi rend="small">レ</hi>解胸脇滿而嘔、日晡所發<hi rend="small">二</hi></ab>
+<pb n="021" facs="https://kokusho.nijl.ac.jp/biblio/300055543/canvas/20"/>
+<ab xml:id="c021R01" type="column" n="R01">潮熱、<hi rend="small">一</hi>已而微利、此本柴胡證、下<hi rend="small">レ</hi>之而不<hi rend="small">レ</hi>得<hi rend="small">レ</hi>利、今反利</ab>
+<ab xml:id="c021R02" type="column" n="R02">者、知醫以<hi rend="small">二</hi>丸藥<hi rend="small">一</hi>下<hi rend="small">レ</hi>之、非<hi rend="small">二</hi>其治<hi rend="small">一</hi>也、潮熱者實也、先宜<hi rend="small">二</hi>小</ab>
+<ab xml:id="c021R03" type="column" n="R03">柴胡湯<hi rend="small">一</hi>以解<hi rend="small">レ</hi>外、後以<hi rend="small">二</hi>柴胡加芒硝湯<hi rend="small">一</hi>主<hi rend="small">レ</hi>之、先也者預</ab>
+<ab xml:id="c021R04" type="column" n="R04">設<hi rend="small">二</hi>後方<hi rend="small">一</hi>之辭也、其他設<hi rend="small">二</hi>數方、<hi rend="small">一</hi>以示<hi rend="small">二</hi>其治法<hi rend="small">一</hi>者、不<hi rend="small">レ</hi>爲<hi rend="small">レ</hi>尠、</ab>
+<ab xml:id="c021R05" type="column" n="R05">皆有<hi rend="small">二</hi>其辭例存<hi rend="small">一</hi>焉、由<hi rend="small">レ</hi>是觀<hi rend="small">レ</hi>之、治法有<hi rend="small">二</hi>先後、<hi rend="small">一</hi>方有<hi rend="small">二</hi>正變、<hi rend="small">一</hi></ab>
+<ab xml:id="c021R06" type="column" n="R06">古之道也明矣、雖<hi rend="small">レ</hi>然、前方不<hi rend="small">レ</hi>得<hi rend="small">二</hi>其所、<hi rend="small">一</hi>後方亦無<hi rend="small">レ</hi>效、故</ab>
+<ab xml:id="c021R07" type="column" n="R07">仲景氏之論<hi rend="small">二</hi>列方<hi rend="small">一</hi>也、先<hi rend="small">二</hi>經方、<hi rend="small">一</hi>而後<hi rend="small">二</hi>變方<hi rend="small">一</hi>焉、蓋其先<hi rend="small">二</hi>經</ab>
+<ab xml:id="c021R08" type="column" n="R08">方<hi rend="small">一</hi>者、以論<hi rend="small">三</hi>疾病之所<hi rend="small">レ</hi>位、與<hi rend="small">二</hi>治法之所<hi rend="small">一</hi><hi rend="small">レ</hi>本也、其後<hi rend="small">二</hi>變方<hi rend="small">一</hi></ab>
+<ab xml:id="c021R09" type="column" n="R09">者、以示<hi rend="small">三</hi>證之易<hi rend="small">レ</hi>混、與<hi rend="small">二</hi>劑之表裏<hi rend="small">一</hi>也、學者因<hi rend="small">レ</hi>此精思、則</ab>
+<ab xml:id="c021R10" type="column" n="R10">於<hi rend="small">二</hi>其方法、<hi rend="small">一</hi>可<hi rend="small">レ</hi>得<hi rend="small">二</hi>通變之道<hi rend="small">一</hi>矣、是故病有<hi rend="small">二</hi>常道、<hi rend="small">一</hi>而善治</ab>
+<ab xml:id="c021L01" type="column" n="L01">者數出<hi rend="small">レ</hi>奇、方有<hi rend="small">二</hi>常主、<hi rend="small">一</hi>而善用者制<hi rend="small">二</hi>之變、<hi rend="small">一</hi>夫正之變之</ab>
+<ab xml:id="c021L02" type="column" n="L02">權之觀<hi rend="small">レ</hi>之以盡<hi rend="small">二</hi>其能事<hi rend="small">一</hi>者、惟仲景氏之術爲<hi rend="small">レ</hi>爾、</ab>
+<ab xml:id="c021L03" type="column" n="L03">仲景氏之處<hi rend="small">レ</hi>方也、自有<hi rend="small">二</hi>正權、<hi rend="small">一</hi>正者常也、權者變也、譬<hi rend="small">二</hi></ab>
+<ab xml:id="c021L04" type="column" n="L04">諸禮之有<hi rend="small">一</hi><hi rend="small">レ</hi>權也、禮之不<hi rend="small">レ</hi>知、而權豈可<hi rend="small">レ</hi>爲焉乎、未<hi rend="small">レ</hi>知<hi rend="small">二</hi>方</ab>
+<ab xml:id="c021L05" type="column" n="L05">之正<hi rend="small">一</hi>焉得<hi rend="small">二</hi>方之權<hi rend="small">一</hi>不<hi rend="small">レ</hi>可<hi rend="small">二</hi>以不<hi rend="small">一</hi><hi rend="small">レ</hi>辨焉、今姑言<hi rend="small">二</hi>其一二、<hi rend="small">一</hi>桂</ab>
+<ab xml:id="c021L06" type="column" n="L06">枝湯、本解<hi rend="small">二</hi>太陽中風、及太陰表熱、<hi rend="small">一</hi>是其正也、治<hi rend="small">二</hi>下後</ab>
+<ab xml:id="c021L07" type="column" n="L07">其氣上衝、及霍亂後身痛不<hi rend="small">一</hi><hi rend="small">レ</hi>休、是其權也、大靑龍湯、</ab>
+<ab xml:id="c021L08" type="column" n="L08">治<hi rend="small">下</hi>不<hi rend="small">二</hi>汗出、<hi rend="small">一</hi>而煩躁、<hi rend="small">上</hi>小靑龍湯、治<hi rend="small">三</hi>表不<hi rend="small">レ</hi>解心下有<hi rend="small">二</hi>水氣、<hi rend="small">一</hi></ab>
+<ab xml:id="c021L09" type="column" n="L09">并是正也、二湯共治<hi rend="small">二</hi>溢飮、<hi rend="small">一</hi>是其權也、茯苓甘草湯、治<hi rend="small">二</hi></ab>
+<ab xml:id="c021L10" type="column" n="L10">汗出不<hi rend="small">一</hi><hi rend="small">レ</hi>渴、是其正也、治<hi rend="small">二</hi>厥而心下悸、<hi rend="small">一</hi>是其權也、小柴</ab>
+<pb n="022" facs="https://kokusho.nijl.ac.jp/biblio/300055543/canvas/21"/>
+<ab xml:id="c022R01" type="column" n="R01">胡湯、治<hi rend="small">二</hi>往來寒熱、胸脇苦滿、<hi rend="small">一</hi>是其正也、治<hi rend="small">三</hi>熱入<hi rend="small">二</hi>血室<hi rend="small">一</hi></ab>
+<ab xml:id="c022R02" type="column" n="R02">及發露得<hi rend="small">レ</hi>風、是其權也、小建中湯、治<hi rend="small">二</hi>腹中急痛、<hi rend="small">一</hi>是其</ab>
+<ab xml:id="c022R03" type="column" n="R03">正也、治<hi rend="small">二</hi>虛勞裏急、<hi rend="small">一</hi>是其權也、炙甘草湯、治<hi rend="small">二</hi>心動悸、<hi rend="small">一</hi>是</ab>
+<ab xml:id="c022R04" type="column" n="R04">其正也、治<hi rend="small">二</hi>肺痿、<hi rend="small">一</hi>是其權也、瀉心湯、治<hi rend="small">二</hi>心下痞、<hi rend="small">一</hi>是其正</ab>
+<ab xml:id="c022R05" type="column" n="R05">也、治<hi rend="small">二</hi>吐血衄血、<hi rend="small">一</hi>是其權也、半夏瀉心湯、治<hi rend="small">二</hi>心下痞鞕、<hi rend="small">一</hi></ab>
+<ab xml:id="c022R06" type="column" n="R06">是其正也、治<hi rend="small">二</hi>雜嘔、<hi rend="small">一</hi>是其權也、瓜蔕散、治<hi rend="small">三</hi>邪結<hi rend="small">二</hi>在胃中、<hi rend="small">一</hi></ab>
+<ab xml:id="c022R07" type="column" n="R07">是其正也、治<hi rend="small">三</hi>宿食在<hi rend="small">二</hi>上脘、<hi rend="small">一</hi>是其權也、承氣湯、治<hi rend="small">二</hi>燥屎</ab>
+<ab xml:id="c022R08" type="column" n="R08">腹滿、<hi rend="small">一</hi>是其正也、治<hi rend="small">二</hi>惡露不<hi rend="small">レ</hi>盡、小腹堅痛、<hi rend="small">一</hi>是其權也、吳</ab>
+<ab xml:id="c022R09" type="column" n="R09">茱萸湯、治<hi rend="small">二</hi>少陰吐利煩躁、<hi rend="small">一</hi>是其正也、治<hi rend="small">三</hi>陽明食穀欲<hi rend="small">レ</hi></ab>
+<ab xml:id="c022R10" type="column" n="R10">嘔、是其權也、理中湯、治<hi rend="small">二</hi>胃寒、<hi rend="small">一</hi>是其正也、治<hi rend="small">二</hi>胃痺、<hi rend="small">一</hi>是其</ab>
+<ab xml:id="c022L01" type="column" n="L01">權也、凡一方載<hi rend="small">二</hi>數條<hi rend="small">一</hi>者、亦自有<hi rend="small">二</hi>正權<hi rend="small">一</hi>而存焉、若<hi rend="small">下</hi>五苓</ab>
+<ab xml:id="c022L02" type="column" n="L02">散理中丸之於<hi rend="small">二</hi>霍亂、<hi rend="small">一</hi>柴胡建中等湯之於<hi rend="small">二</hi>黃疸、<hi rend="small">一</hi>茯苓</ab>
+<ab xml:id="c022L03" type="column" n="L03">桂枝白朮甘草湯之於<hi rend="small">二</hi>支飮、<hi rend="small">一</hi>十棗湯之於<hi rend="small">二</hi>懸飮、<hi rend="small">一</hi>桂枝</ab>
+<ab xml:id="c022L04" type="column" n="L04">附子湯、甘草附子湯之於<hi rend="small">中</hi>風溼、若歷節風、<hi rend="small">上</hi>豈其不<hi rend="small">レ</hi>然</ab>
+<ab xml:id="c022L05" type="column" n="L05">乎、學者不<hi rend="small">二</hi>翅觀<hi rend="small">二</hi>於斯、<hi rend="small">一</hi>宋元以降亦可<hi rend="small">二</hi>以擴充<hi rend="small">一</hi>焉、夫方</ab>
+<ab xml:id="c022L06" type="column" n="L06">者莫<hi rend="small">レ</hi>古<hi rend="small">二</hi>於仲景氏、<hi rend="small">一</hi>而仲景氏之新加之與<hi rend="small">二</hi>古去、<hi rend="small">一</hi>雖<hi rend="small">レ</hi>未<hi rend="small">レ</hi></ab>
+<ab xml:id="c022L07" type="column" n="L07">可<hi rend="small">レ</hi>知、然其於<hi rend="small">レ</hi>方、不<hi rend="small">二</hi>苟作、<hi rend="small">一</hi>務從<hi rend="small">二</hi>其簡、<hi rend="small">一</hi>蓋用<hi rend="small">レ</hi>方簡者、其術</ab>
+<ab xml:id="c022L08" type="column" n="L08">日精、用<hi rend="small">レ</hi>方繁者、其術日粗、世醫動輒以<hi rend="small">レ</hi>簡爲<hi rend="small">レ</hi>粗、以<hi rend="small">レ</hi>繁</ab>
+<ab xml:id="c022L09" type="column" n="L09">爲<hi rend="small">レ</hi>精、何相戾之甚也、古華佗氏、亦稱<hi rend="small">三</hi>獨識<hi rend="small">二</hi>精方、<hi rend="small">一</hi>而所<hi rend="small">レ</hi></ab>
+<ab xml:id="c022L10" type="column" n="L10">運用、<hi rend="small">一</hi>不<hi rend="small">レ</hi>過<hi rend="small">二</hi>數首、<hi rend="small">一</hi>扁鵲之衆方、孰若巧之一伎、陳若虛</ab>
+<pb n="023" facs="https://kokusho.nijl.ac.jp/biblio/300055543/canvas/22"/>
+<ab xml:id="c023R01" type="column" n="R01">曰、方不<hi rend="small">レ</hi>在<hi rend="small">レ</hi>多、心契則靈、李建齋亦曰、與<hi rend="small">二</hi>其方多而效</ab>
+<ab xml:id="c023R02" type="column" n="R02">少、<hi rend="small">一</hi>莫<hi rend="small">レ</hi>若<hi rend="small">三</hi>方少而意深、<hi rend="small">一</hi>夫審<hi rend="small">二</hi>察病情病機、辨<hi rend="small">二</hi>別陰陽風</ab>
+<ab xml:id="c023R03" type="column" n="R03">寒、藥品之體用、方劑之正權、苟不<hi rend="small">レ</hi>爽<hi rend="small">二</hi>毫髮、<hi rend="small">一</hi>則不<hi rend="small">二</hi>必奇</ab>
+<ab xml:id="c023R04" type="column" n="R04">品異術、<hi rend="small">一</hi>而沈痼艱險之疾、服<hi rend="small">レ</hi>之不<hi rend="small">レ</hi>無<hi rend="small">レ</hi>效、此乃仲景氏</ab>
+<ab xml:id="c023R05" type="column" n="R05">之方也、降至<hi rend="small">二</hi>千金外臺、<hi rend="small">一</hi>方劑雖<hi rend="small">レ</hi>博、已乏<hi rend="small">二</hi>化機、<hi rend="small">一</hi>適有<hi rend="small">下</hi>不<hi rend="small">三</hi></ab>
+<ab xml:id="c023R06" type="column" n="R06">汎<hi rend="small">二</hi>濫於仲景氏之典型<hi rend="small">一</hi>者、<hi rend="small">上</hi>其去<hi rend="small">レ</hi>古未<hi rend="small">レ</hi>遠故耳、概多味</ab>
+<ab xml:id="c023R07" type="column" n="R07">者可<hi rend="small">レ</hi>疑矣、韓天爵云、處<hi rend="small">レ</hi>方正不<hi rend="small">二</hi>必多品、<hi rend="small">一</hi>但看<hi rend="small">二</hi>仲景方</ab>
+<ab xml:id="c023R08" type="column" n="R08">何等簡甚、世醫又欲<hi rend="small">三</hi>以<hi rend="small">二</hi>數藥<hi rend="small">一</hi>兼<hi rend="small">二</hi>治數證、<hi rend="small">一</hi>自謂無<hi rend="small">レ</hi>所<hi rend="small">レ</hi>遺</ab>
+<ab xml:id="c023R09" type="column" n="R09">焉、凡方有<hi rend="small">二</hi>一方之妙用、<hi rend="small">一</hi>若必拘<hi rend="small">二</hi>一味治<hi rend="small">二</hi>一證、<hi rend="small">一</hi>每病設<hi rend="small">二</hi></ab>
+<ab xml:id="c023R10" type="column" n="R10">之方、<hi rend="small">一</hi>是曷有<hi rend="small">二</hi>盡期<hi rend="small">一</hi>乎、仲景氏曰、有<hi rend="small">二</hi>柴胡證、<hi rend="small">一</hi>但見<hi rend="small">二</hi>一證、</ab>
+<ab xml:id="c023L01" type="column" n="L01">便是、不<hi rend="small">二</hi>必悉具、<hi rend="small">一</hi>學者其思<hi rend="small">レ</hi>諸、</ab>
+<ab xml:id="c023L02" type="column" n="L02">仲景氏之書、論證之詳悉、方劑之精簡、陰陽之妙用、</ab>
+<ab xml:id="c023L03" type="column" n="L03">疾病之玄機、蓋存<hi rend="small">二</hi>於此<hi rend="small">一</hi>矣、醫之治<hi rend="small">レ</hi>病也、一傷寒論足</ab>
+<ab xml:id="c023L04" type="column" n="L04">矣、故學<hi rend="small">レ</hi>醫者、規則未<hi rend="small">レ</hi>建<hi rend="small">二</hi>於心、<hi rend="small">一</hi>則不<hi rend="small">二</hi>必多讀<hi rend="small">一</hi><hi rend="small">レ</hi>書、亦服膺</ab>
+<ab xml:id="c023L05" type="column" n="L05">一傷寒論足矣、若其胸中已有<hi rend="small">二</hi>成竹之操、<hi rend="small">一</hi>而後可<hi rend="small">下</hi>普</ab>
+<ab xml:id="c023L06" type="column" n="L06">漁<hi rend="small">二</hi>獵醫書、<hi rend="small">一</hi>以知<hi rend="small">中</hi>各家之理療、<hi rend="small">上</hi>如<hi rend="small">二</hi>劉氏之火、李氏之脾</ab>
+<ab xml:id="c023L07" type="column" n="L07">胃、朱氏之痰、陶氏之傷寒、吳氏之溫疫、陳氏之婦人、</ab>
+<ab xml:id="c023L08" type="column" n="L08">錢氏之小兒、<hi rend="small">一</hi>非<hi rend="small">二</hi>全無<hi rend="small">二</hi>一二之所<hi rend="small">一</hi><hi rend="small">レ</hi>得、乃可<hi rend="small">下</hi>收<hi rend="small">二</hi>其所<hi rend="small">一</hi><hi rend="small">レ</hi>得以</ab>
+<ab xml:id="c023L09" type="column" n="L09">資<hi rend="small">中</hi>我治<hi rend="small">上</hi>矣、夫睿莫<hi rend="small">レ</hi>過<hi rend="small">二</hi>於堯舜、<hi rend="small">一</hi>咨吁都俞好<hi rend="small">レ</hi>問察<hi rend="small">レ</hi>邇、未</ab>
+<ab xml:id="c023L10" type="column" n="L10">嘗謂<hi rend="small">二</hi>此足<hi rend="small">一</hi>矣、以<hi rend="small">二</hi>孔子之聖、<hi rend="small">一</hi>猶問<hi rend="small">二</hi>於聃、學<hi rend="small">二</hi>于襄、而曰<hi rend="small">二</hi>敏</ab>
+<pb n="024" facs="https://kokusho.nijl.ac.jp/biblio/300055543/canvas/23"/>
+<ab xml:id="c024R01" type="column" n="R01">以求<hi rend="small">一</hi><hi rend="small">レ</hi>之、是其所<hi rend="small">二</hi>以集大成<hi rend="small">一</hi>也、吾於<hi rend="small">二</hi>我業<hi rend="small">一</hi>也亦然、苟有<hi rend="small">三</hi></ab>
+<ab xml:id="c024R02" type="column" n="R02">益<hi rend="small">二</hi>于治事、<hi rend="small">一</hi>何齊宋元、雖<hi rend="small">二</hi>俗間所<hi rend="small">一</hi><hi rend="small">レ</hi>傳、不<hi rend="small">二</hi>必擯棄、<hi rend="small">一</hi>宜<hi rend="small">三</hi>博求</ab>
+<ab xml:id="c024R03" type="column" n="R03">普問、<hi rend="small">一</hi>以輔<hi rend="small">二</hi>吾之術<hi rend="small">一</hi>矣、小技焉不<hi rend="small">レ</hi>修、而亦何常方之有、</ab>
+<ab xml:id="c024R04" type="column" n="R04">古人有<hi rend="small">レ</hi>言、曰、前<hi rend="small">二</hi>乎仲景<hi rend="small">一</hi>有<hi rend="small">レ</hi>法無<hi rend="small">レ</hi>方、後<hi rend="small">二</hi>乎仲景<hi rend="small">一</hi>有<hi rend="small">レ</hi>方無<hi rend="small">レ</hi></ab>
+<ab xml:id="c024R05" type="column" n="R05">法、方法具備者、唯仲景爾、然世惟用<hi rend="small">二</hi>仲景氏之方、<hi rend="small">一</hi>或</ab>
+<ab xml:id="c024R06" type="column" n="R06">謂隨<hi rend="small">レ</hi>證治<hi rend="small">レ</hi>之、取<hi rend="small">三</hi>之於大槪、<hi rend="small">一</hi>而循<hi rend="small">二</hi>仲景氏之法<hi rend="small">一</hi>者鮮矣、</ab>
+<ab xml:id="c024R07" type="column" n="R07">惟用<hi rend="small">レ</hi>方者推<hi rend="small">二</hi>之於藥味、<hi rend="small">一</hi>而不<hi rend="small">レ</hi>識<hi rend="small">三</hi>法之應<hi rend="small">二</hi>於活物<hi rend="small">一</hi>也、夫</ab>
+<ab xml:id="c024R08" type="column" n="R08">有<hi rend="small">レ</hi>方無<hi rend="small">レ</hi>法、無<hi rend="small">二</hi>以識<hi rend="small">一</hi><hi rend="small">レ</hi>病、有<hi rend="small">レ</hi>法無<hi rend="small">レ</hi>方何以治<hi rend="small">レ</hi>之、蓋識<hi rend="small">レ</hi>病之</ab>
+<ab xml:id="c024R09" type="column" n="R09">要、在<hi rend="small">レ</hi>辨<hi rend="small">二</hi>其脉證<hi rend="small">一</hi>而施治之要在<hi rend="small">レ</hi>循<hi rend="small">二</hi>其法則、<hi rend="small">一</hi>是故仲景</ab>
+<ab xml:id="c024R10" type="column" n="R10">氏之於<hi rend="small">レ</hi>論也、以<hi rend="small">二</hi>脉證<hi rend="small">一</hi>爲<hi rend="small">レ</hi>本、治法從<hi rend="small">レ</hi>之、三陽三陰篇首</ab>
+<ab xml:id="c024L01" type="column" n="L01">曰、辨<hi rend="small">二</hi>某病脉證并治法、<hi rend="small">一</hi>例曰、觀<hi rend="small">二</hi>其脉證、<hi rend="small">一</hi>知<hi rend="small">二</hi>犯何逆、<hi rend="small">一</hi>隨<hi rend="small">レ</hi></ab>
+<ab xml:id="c024L02" type="column" n="L02">證治<hi rend="small">レ</hi>之、可<hi rend="small">二</hi>以見<hi rend="small">一</hi>焉、夫雖<hi rend="small">レ</hi>云隨<hi rend="small">レ</hi>證治<hi rend="small">レ</hi>之、亦有<hi rend="small">レ</hi>差焉、或措<hi rend="small">二</hi></ab>
+<ab xml:id="c024L03" type="column" n="L03">彼重、<hi rend="small">一</hi>而先救<hi rend="small">二</hi>此輕、<hi rend="small">一</hi>或捨<hi rend="small">二</hi>其主、<hi rend="small">一</hi>而先攻<hi rend="small">二</hi>之客、<hi rend="small">一</hi>論曰、大陽</ab>
+<ab xml:id="c024L04" type="column" n="L04">病、三日發汗不<hi rend="small">レ</hi>解、蒸蒸發熱者、屬<hi rend="small">レ</hi>胃也、又曰、陽明病、</ab>
+<ab xml:id="c024L05" type="column" n="L05">脉遲、汗出多、微惡寒者、表未<hi rend="small">レ</hi>解也、或傷寒六七日、目</ab>
+<ab xml:id="c024L06" type="column" n="L06">中不<hi rend="small">二</hi>了了、<hi rend="small">一</hi>脉雖<hi rend="small">レ</hi>浮有<hi rend="small">二</hi>可<hi rend="small">レ</hi>下者、<hi rend="small">一</hi>少陰病二三日、脉雖<hi rend="small">レ</hi>沈、</ab>
+<ab xml:id="c024L07" type="column" n="L07">亦有<hi rend="small">二</hi>可<hi rend="small">レ</hi>汗者、<hi rend="small">一</hi>是以大陽發熱如<hi rend="small">レ</hi>此、而不<hi rend="small">レ</hi>可<hi rend="small">レ</hi>與<hi rend="small">二</hi>桂枝湯、<hi rend="small">一</hi></ab>
+<ab xml:id="c024L08" type="column" n="L08">陽明脉遲如<hi rend="small">レ</hi>彼、而不<hi rend="small">レ</hi>可<hi rend="small">レ</hi>與<hi rend="small">二</hi>承氣湯、<hi rend="small">一</hi>柴胡不<hi rend="small">レ</hi>可<hi rend="small">二</hi>以治<hi rend="small">二</hi>面</ab>
+<ab xml:id="c024L09" type="column" n="L09">垢口不仁、<hi rend="small">一</hi>四逆不<hi rend="small">レ</hi>可<hi rend="small">二</hi>以治<hi rend="small">二</hi>自利淸水、<hi rend="small">一</hi>於<hi rend="small">レ</hi>是建<hi rend="small">二</hi>合倂表</ab>
+<ab xml:id="c024L10" type="column" n="L10">裏之目、<hi rend="small">一</hi>以別<hi rend="small">二</hi>脉證之正變、<hi rend="small">一</hi>差<hi rend="small">二</hi>以治法之先後、糾<hi rend="small">レ</hi>之以</ab>
+<pb n="025" facs="https://kokusho.nijl.ac.jp/biblio/300055543/canvas/24"/>
+<ab xml:id="c025R01" type="column" n="R01">例<hi rend="small">一</hi>也、故陰陽合倂表裏眞假者、辨<hi rend="small">二</hi>脉證之章程、<hi rend="small">一</hi>而與<hi rend="small">二</hi></ab>
+<ab xml:id="c025R02" type="column" n="R02">脉證<hi rend="small">一</hi>不<hi rend="small">レ</hi>可<hi rend="small">レ</hi>離者也、是以繫<hi rend="small">二</hi>脉證於名、<hi rend="small">一</hi>推<hi rend="small">二</hi>治法於例、<hi rend="small">一</hi>隨<hi rend="small">二</hi></ab>
+<ab xml:id="c025R03" type="column" n="R03">病位之正變<hi rend="small">一</hi>而制<hi rend="small">レ</hi>之、是爲<hi rend="small">二</hi>隨<hi rend="small">レ</hi>證治<hi rend="small">一</hi><hi rend="small">レ</hi>之也、若不<hi rend="small">レ</hi>從<hi rend="small">レ</hi>之、則</ab>
+<ab xml:id="c025R04" type="column" n="R04">證不<hi rend="small">レ</hi>足<hi rend="small">二</hi>以爲<hi rend="small">一</hi><hi rend="small">レ</hi>證、豈可<hi rend="small">三</hi>妄謂<hi rend="small">二</hi>隨<hi rend="small">レ</hi>證治<hi rend="small">一</hi><hi rend="small">レ</hi>之哉、且其不<hi rend="small">レ</hi>稱<hi rend="small">二</hi>仲</ab>
+<ab xml:id="c025R05" type="column" n="R05">景氏之流、<hi rend="small">一</hi>而稱<hi rend="small">二</hi>古方家<hi rend="small">一</hi>者、豈亦有<hi rend="small">レ</hi>所<hi rend="small">レ</hi>忌邪、無論<hi rend="small">二</hi>其取<hi rend="small">レ</hi></ab>
+<ab xml:id="c025R06" type="column" n="R06">之於仲景氏、<hi rend="small">一</hi>假令雜<hi rend="small">三</hi>取宋元諸氏之方、<hi rend="small">一</hi>辨<hi rend="small">二</hi>三陽三陰</ab>
+<ab xml:id="c025R07" type="column" n="R07">之位、<hi rend="small">一</hi>別<hi rend="small">二</hi>合倂二者、<hi rend="small">一</hi>諦<hi rend="small">二</hi>表裏之眞假、<hi rend="small">一</hi>而不<hi rend="small">レ</hi>誤<hi rend="small">二</hi>先後之序、<hi rend="small">一</hi></ab>
+<ab xml:id="c025R08" type="column" n="R08">能契<hi rend="small">二</hi>仲景氏之規則、<hi rend="small">一</hi>而施<hi rend="small">二</hi>之於病、<hi rend="small">一</hi>則古方未<hi rend="small">二</hi>必靈、<hi rend="small">一</hi>新</ab>
+<ab xml:id="c025R09" type="column" n="R09">方未<hi rend="small">二</hi>必無<hi rend="small">一</hi><hi rend="small">レ</hi>妙也、脉證者本也、處方者末也、仲景氏旣</ab>
+<ab xml:id="c025R10" type="column" n="R10">論<hi rend="small">二</hi>脉證、<hi rend="small">一</hi>從<hi rend="small">レ</hi>之以<hi rend="small">二</hi>治法、<hi rend="small">一</hi>若<hi rend="small">二</hi>綱之在<hi rend="small">一</hi><hi rend="small">レ</hi>綱、有<hi rend="small">レ</hi>條不<hi rend="small">レ</hi>紊、實可<hi rend="small">レ</hi>稱<hi rend="small">二</hi></ab>
+<ab xml:id="c025L01" type="column" n="L01">古法、<hi rend="small">一</hi>古法不<hi rend="small">レ</hi>可<hi rend="small">レ</hi>不<hi rend="small">二</hi>欽從<hi rend="small">一</hi>也、若不<hi rend="small">二</hi>欽從<hi rend="small">一</hi><hi rend="small">レ</hi>之、而惟古方之</ab>
+<ab xml:id="c025L02" type="column" n="L02">崇、可<hi rend="small">レ</hi>謂<hi rend="small">二</hi>未<hi rend="small">レ</hi>免<hi rend="small">一</hi>宋局之誚矣、古人嘗稱、讀<hi rend="small">二</hi>仲景之書、<hi rend="small">一</hi>不<hi rend="small">レ</hi></ab>
+<ab xml:id="c025L03" type="column" n="L03">守<hi rend="small">二</hi>仲景之方、<hi rend="small">一</hi>所<hi rend="small">三</hi>以學<hi rend="small">二</hi>仲景<hi rend="small">一</hi>也、余亦謂以<hi rend="small">二</hi>傷寒論<hi rend="small">一</hi>治<hi rend="small">二</hi>衆</ab>
+<ab xml:id="c025L04" type="column" n="L04">病<hi rend="small">一</hi>者、非<hi rend="small">下</hi>割<hi rend="small">二</hi>證方于此<hi rend="small">一</hi>之謂<hi rend="small">上</hi>矣、</ab>
+<ab xml:id="c025L05" type="column" n="L05">世唯知<hi rend="small">三</hi>傷寒論爲<hi rend="small">二</hi>衆方之祖、<hi rend="small">一</hi>而不<hi rend="small">レ</hi>知<hi rend="small">二</hi>其統<hi rend="small">三</hi>雜病之治</ab>
+<ab xml:id="c025L06" type="column" n="L06">法、<hi rend="small">一</hi>其稍知<hi rend="small">レ</hi>統<hi rend="small">二</hi>雜病之治法、<hi rend="small">一</hi>而不<hi rend="small">レ</hi>知<hi rend="small">二</hi>其名義、<hi rend="small">一</hi>諸說分涌、</ab>
+<ab xml:id="c025L07" type="column" n="L07">終無<hi rend="small">レ</hi>歸<hi rend="small">レ</hi>一焉、凡名<hi rend="small">二</hi>於書、<hi rend="small">一</hi>各約<hi rend="small">二</hi>其所<hi rend="small">一</hi><hi rend="small">レ</hi>述、而題<hi rend="small">レ</hi>之也、如<hi rend="small">二</hi>傷</ab>
+<ab xml:id="c025L08" type="column" n="L08">寒之名、<hi rend="small">一</hi>亦不<hi rend="small">レ</hi>然哉、夫視<hi rend="small">二</hi>古文、<hi rend="small">一</hi>非<hi rend="small">レ</hi>如<hi rend="small">二</hi>所<hi rend="small">レ</hi>謂披<hi rend="small">レ</hi>沙揀<hi rend="small">レ</hi>金往</ab>
+<ab xml:id="c025L09" type="column" n="L09">往見<hi rend="small">一</hi><hi rend="small">レ</hi>寶、則焉得<hi rend="small">二</hi>其實<hi rend="small">一</hi>乎、然諸家之說<hi rend="small">二</hi>傷寒、<hi rend="small">一</hi>與<hi rend="small">二</hi>本論之</ab>
+<ab xml:id="c025L10" type="column" n="L10">言<hi rend="small">一</hi>不<hi rend="small">二</hi>相符、<hi rend="small">一</hi>其所<hi rend="small">三</hi>以不<hi rend="small">二</hi>相符<hi rend="small">一</hi>者、因<hi rend="small">レ</hi>不<hi rend="small">レ</hi>師<hi rend="small">レ</hi>古歟、抑亦不<hi rend="small">レ</hi>知<hi rend="small">下</hi></ab>
+<pb n="026" facs="https://kokusho.nijl.ac.jp/biblio/300055543/canvas/25"/>
+<ab xml:id="c026R01" type="column" n="R01">合<hi rend="small">二</hi>轍於文辭、<hi rend="small">一</hi>徵<hi rend="small">中</hi>驗於活物<hi rend="small">上</hi>之所<hi rend="small">レ</hi>致也、故如<hi rend="small">二</hi>證與<hi rend="small">レ</hi>例之</ab>
+<ab xml:id="c026R02" type="column" n="R02">別、<hi rend="small">一</hi>及冒首日數之義、文辭之倒序、用字之緩急、則棄</ab>
+<ab xml:id="c026R03" type="column" n="R03">而如<hi rend="small">レ</hi>土、是已失<hi rend="small">レ</hi>實者也、是以不<hi rend="small">レ</hi>能<hi rend="small">レ</hi>審<hi rend="small">二</hi>三陽三陰之立</ab>
+<ab xml:id="c026R04" type="column" n="R04">意、<hi rend="small">一</hi>漫認<hi rend="small">二</hi>寒字<hi rend="small">一</hi>以爲<hi rend="small">二</hi>嚴寒之寒、<hi rend="small">一</hi>或爲<hi rend="small">二</hi>陰邪之稱、<hi rend="small">一</hi>取<hi rend="small">三</hi>之於</ab>
+<ab xml:id="c026R05" type="column" n="R05">一種之病名、<hi rend="small">一</hi>而不能窺<hi rend="small">二</hi>所謂雜病<hi rend="small">一</hi>者、亦無不以統<hi rend="small">一</hi>焉、</ab>
+<ab xml:id="c026R06" type="column" n="R06">悲哉、凡病之千態萬狀、無<hi rend="small">レ</hi>有<hi rend="small">二</hi>究極、<hi rend="small">一</hi>變化逆順、不<hi rend="small">レ</hi>可<hi rend="small">二</hi>端</ab>
+<ab xml:id="c026R07" type="column" n="R07">倪<hi rend="small">一</hi>矣、然而統<hi rend="small">レ</hi>之者陰陽也、故仲景氏、辨<hi rend="small">二</hi>三陽三陰<hi rend="small">一</hi>而</ab>
+<ab xml:id="c026R08" type="column" n="R08">繫<hi rend="small">レ</hi>之以<hi rend="small">二</hi>脉證、<hi rend="small">一</hi>而後變化逆順、猶<hi rend="small">レ</hi>視<hi rend="small">二</hi>諸掌、<hi rend="small">一</hi>陰陽者何、寒</ab>
+<ab xml:id="c026R09" type="column" n="R09">熱是已、故約<hi rend="small">二</hi>寒熱於一寒、<hi rend="small">一</hi>而曰<hi rend="small">二</hi>傷寒、<hi rend="small">一</hi>猶<hi rend="small">二</hi>春夏秋冬約</ab>
+<ab xml:id="c026R10" type="column" n="R10">曰<hi rend="small">二</hi>春秋<hi rend="small">一</hi>也、深齋先生獨得<hi rend="small">二</hi>其義<hi rend="small">一</hi>曰、寒也者邪之名也、</ab>
+<ab xml:id="c026L01" type="column" n="L01">實千古之快論哉、寒熱何其冬時、又況陰邪乎、</ab>
+<ab xml:id="c026L02" type="column" n="L02">易張子曰、仲景藥、爲<hi rend="small">二</hi>萬世法、<hi rend="small">一</hi>號<hi rend="small">二</hi>羣方之祖、<hi rend="small">一</hi>治<hi rend="small">二</hi>雜病<hi rend="small">一</hi>若<hi rend="small">レ</hi></ab>
+<ab xml:id="c026L03" type="column" n="L03">神、旨哉言乎、夫傷寒論之所<hi rend="small">下</hi>以規<hi rend="small">二</hi>則于萬世、<hi rend="small">一</hi>而神<hi rend="small">中</hi>于</ab>
+<ab xml:id="c026L04" type="column" n="L04">雜病<hi rend="small">上</hi>者、蓋以<hi rend="small">下</hi>度<hi rend="small">二</hi>百端之轉機、<hi rend="small">一</hi>而定<hi rend="small">二</hi>之於六位、<hi rend="small">一</hi>不<hi rend="small">レ</hi>委<hi rend="small">二</hi>曲</ab>
+<ab xml:id="c026L05" type="column" n="L05">之於文辭、<hi rend="small">一</hi>而盡<hi rend="small">二</hi>之於微言、<hi rend="small">一</hi>使<hi rend="small">丙</hi>學者思以得<hi rend="small">乙</hi>其責之於</ab>
+<ab xml:id="c026L06" type="column" n="L06">脉證、<hi rend="small">一</hi>不<hi rend="small">三</hi>必求<hi rend="small">二</hi>之於經絡之義<hi rend="small">甲</hi>故<hi rend="small">上</hi>也、夫病之爲<hi rend="small">二</hi>活物、<hi rend="small">一</hi>元</ab>
+<ab xml:id="c026L07" type="column" n="L07">爲<hi rend="small">二</hi>萬變、<hi rend="small">一</hi>比<hi rend="small">二</hi>之常山蛇勢、<hi rend="small">一</hi>唯傷寒論乎、應<hi rend="small">レ</hi>之治術之粲</ab>
+<ab xml:id="c026L08" type="column" n="L08">然、簡冊之昭然、自<hi rend="small">レ</hi>非<hi rend="small">二</hi>醫聖、<hi rend="small">一</hi>其孰能至<hi rend="small">二</hi>于此<hi rend="small">一</hi>哉、若<hi rend="small">二</hi>其衆</ab>
+<ab xml:id="c026L09" type="column" n="L09">方、<hi rend="small">一</hi>則因<hi rend="small">レ</hi>病以設<hi rend="small">レ</hi>之、非<hi rend="small">二</hi>執<hi rend="small">レ</hi>方以待<hi rend="small">一</hi><hi rend="small">レ</hi>病、故瑣瑣焉者、不<hi rend="small">二</hi>必</ab>
+<ab xml:id="c026L10" type="column" n="L10">備<hi rend="small">一</hi>焉、與<hi rend="small">下</hi>後世方書、一病一證、必舉<hi rend="small">二</hi>方藥、<hi rend="small">一</hi>膠柱鼓瑟者<hi rend="small">上</hi></ab>
+<pb n="027" facs="https://kokusho.nijl.ac.jp/biblio/300055543/canvas/26"/>
+<ab xml:id="c027R01" type="column" n="R01">天壤不<hi rend="small">レ</hi>啻也、學者若能熟<hi rend="small">二</hi>此道、<hi rend="small">一</hi>則一方可<hi rend="small">二</hi>以治<hi rend="small">二</hi>百病、<hi rend="small">一</hi></ab>
+<ab xml:id="c027R02" type="column" n="R02">新方可<hi rend="small">二</hi>以爲<hi rend="small">二</hi>古方、<hi rend="small">一</hi>方無<hi rend="small">二</hi>新舊、<hi rend="small">一</hi>法有<hi rend="small">二</hi>古今、<hi rend="small">一</hi>是以方之所<hi rend="small">レ</hi></ab>
+<ab xml:id="c027R03" type="column" n="R03">主也、不<hi rend="small">レ</hi>在<hi rend="small">二</hi>新古<hi rend="small">一</hi>而期<hi rend="small">レ</hi>于治<hi rend="small">レ</hi>病、論之所<hi rend="small">レ</hi>主也、不<hi rend="small">レ</hi>關<hi rend="small">二</hi>經絡</ab>
+<ab xml:id="c027R04" type="column" n="R04">度數、<hi rend="small">一</hi>而期<hi rend="small">二</hi>于諦<hi rend="small">レ</hi>事、故不<hi rend="small">二</hi>難<hi rend="small">三</hi>于用<hi rend="small">一</hi><hi rend="small">レ</hi>藥、而難<hi rend="small">二</hi>于識<hi rend="small">上</hi><hi rend="small">レ</hi>證、不<hi rend="small">二</hi>必</ab>
+<ab xml:id="c027R05" type="column" n="R05">拘<hi rend="small">二</hi>拘乎方藥之古今、<hi rend="small">一</hi>唯對<hi rend="small">レ</hi>病議<hi rend="small">レ</hi>證、因<hi rend="small">レ</hi>證處<hi rend="small">レ</hi>方已、今之</ab>
+<ab xml:id="c027R06" type="column" n="R06">用<hi rend="small">二</hi>古方<hi rend="small">一</hi>者、不<hi rend="small">レ</hi>然、視<hi rend="small">二</hi>傷寒論<hi rend="small">一</hi>如<hi rend="small">二</hi>諸方書、<hi rend="small">一</hi>其法則置而不<hi rend="small">レ</hi></ab>
+<ab xml:id="c027R07" type="column" n="R07">講、唯方是用、云仲景氏之所<hi rend="small">レ</hi>垂<hi rend="small">レ</hi>妙也、乃欲<hi rend="small">下</hi>持<hi rend="small">二</hi>論中之</ab>
+<ab xml:id="c027R08" type="column" n="R08">方、<hi rend="small">一</hi>以應<hi rend="small">中</hi>百病、<hi rend="small">上</hi>是猶<hi rend="small">下</hi>張<hi rend="small">二</hi>一目之羅、<hi rend="small">一</hi>以求<hi rend="small">中</hi>衆鳥、<hi rend="small">上</hi>許多證候、</ab>
+<ab xml:id="c027R09" type="column" n="R09">豈一方之所<hi rend="small">二</hi>能籠罩<hi rend="small">一</hi>乎、其不<hi rend="small">レ</hi>取<hi rend="small">二</hi>誤逆、<hi rend="small">一</hi>亦幸免耳、夫醫</ab>
+<ab xml:id="c027R10" type="column" n="R10">而好<hi rend="small">レ</hi>方者、藥不<hi rend="small">二</hi>必離<hi rend="small">一</hi><hi rend="small">レ</hi>病、方亦不<hi rend="small">二</hi>必離<hi rend="small">一</hi><hi rend="small">レ</hi>藥、方是而藥非、</ab>
+<ab xml:id="c027L01" type="column" n="L01">論可<hi rend="small">レ</hi>聽而劑不<hi rend="small">レ</hi>中、故古之善醫者、不<hi rend="small">レ</hi>視<hi rend="small">レ</hi>方、蓋以<hi rend="small">二</hi>方有<hi rend="small">レ</hi></ab>
+<ab xml:id="c027L02" type="column" n="L02">涯病無<hi rend="small">一</hi><hi rend="small">レ</hi>涯也、仲景氏亦以<hi rend="small">二</hi>脉與<hi rend="small">レ</hi>證<hi rend="small">一</hi>試<hi rend="small">レ</hi>方、不<hi rend="small">二</hi>以<hi rend="small">レ</hi>方當<hi rend="small">一</hi><hi rend="small">レ</hi>病、</ab>
+<ab xml:id="c027L03" type="column" n="L03">論曰、方用<hi rend="small">二</hi>前法<hi rend="small">一</hi>又曰、以<hi rend="small">レ</hi>法治<hi rend="small">レ</hi>之、其治法之審詳、莫<hi rend="small">レ</hi>如<hi rend="small">二</hi></ab>
+<ab xml:id="c027L04" type="column" n="L04">仲景氏、<hi rend="small">一</hi>何啻定方乎、今不<hi rend="small">レ</hi>能<hi rend="small">下</hi>以<hi rend="small">二</hi>陰陽之法、<hi rend="small">一</hi>而擴充當<hi rend="small">上</hi><hi rend="small">レ</hi></ab>
+<ab xml:id="c027L05" type="column" n="L05"><hi rend="small">レ</hi>之、而欲<hi rend="small">下</hi>以<hi rend="small">二</hi>有涯之方、<hi rend="small">一</hi>而治<hi rend="small">中</hi>無涯之病、<hi rend="small">上</hi>不<hi rend="small">レ</hi>思之甚矣、余</ab>
+<ab xml:id="c027L06" type="column" n="L06">嘗聞、世之愚者、讀<hi rend="small">レ</hi>方三年、便謂天下無<hi rend="small">レ</hi>病可<hi rend="small">レ</hi>治、治<hi rend="small">レ</hi>病</ab>
+<ab xml:id="c027L07" type="column" n="L07">三年、乃知天下無<hi rend="small">レ</hi>方可<hi rend="small">レ</hi>用、故古人有<hi rend="small">レ</hi>言、云、探索<hi rend="small">二</hi>百方</ab>
+<ab xml:id="c027L08" type="column" n="L08">之藥、<hi rend="small">一</hi>不<hi rend="small">レ</hi>如<hi rend="small">レ</hi>認<hi rend="small">二</hi>一病證、<hi rend="small">一</hi>嗟乎難<hi rend="small">レ</hi>眡者證、易<hi rend="small">レ</hi>過者治、千方</ab>
+<ab xml:id="c027L09" type="column" n="L09">易<hi rend="small">レ</hi>得、一效難<hi rend="small">レ</hi>求、千方之不<hi rend="small">レ</hi>如<hi rend="small">二</hi>一訣、<hi rend="small">一</hi>宜哉、故治療之道、</ab>
+<ab xml:id="c027L10" type="column" n="L10">奇<hi rend="small">二</hi>于方<hi rend="small">一</hi>者惑<hi rend="small">二</hi>於常、<hi rend="small">一</hi>通<hi rend="small">二</hi>乎法<hi rend="small">一</hi>者安<hi rend="small">二</hi>於變、<hi rend="small">一</hi>法立而後轉機</ab>
+<pb n="028" facs="https://kokusho.nijl.ac.jp/biblio/300055543/canvas/27"/>
+<ab xml:id="c028R01" type="column" n="R01">可<hi rend="small">レ</hi>見焉、藥方可<hi rend="small">レ</hi>處焉、假令持<hi rend="small">二</hi>有限之方、<hi rend="small">一</hi>以臨<hi rend="small">二</hi>無涯之</ab>
+<ab xml:id="c028R02" type="column" n="R02">病、<hi rend="small">一</hi>然猶綽綽乎有<hi rend="small">二</hi>餘裕<hi rend="small">一</hi>者、機變百出、馳<hi rend="small">二</hi>驅於法中<hi rend="small">一</hi>也、</ab>
+<ab xml:id="c028R03" type="column" n="R03">是之謂<hi rend="small">三</hi>能用<hi rend="small">二</hi>仲景氏之方法<hi rend="small">一</hi>也</ab>
+<ab xml:id="c028R04" type="column" n="R04">醫之爲<hi rend="small">レ</hi>術也、爲<hi rend="small">レ</hi>之存<hi rend="small">二</hi>於人、<hi rend="small">一</hi>存<hi rend="small">二</hi>於人<hi rend="small">一</hi>之故必俟<hi rend="small">二</hi>其人、<hi rend="small">一</hi>苟</ab>
+<ab xml:id="c028R05" type="column" n="R05">非<hi rend="small">二</hi>其人、<hi rend="small">一</hi>道不<hi rend="small">二</hi>虛行、<hi rend="small">一</hi>故春秋已前、和緩之方書蔑聞、史</ab>
+<ab xml:id="c028R06" type="column" n="R06">記道書略載<hi rend="small">二</hi>扁鵲倉公之數方、<hi rend="small">一</hi>亦必其禁方、而非<hi rend="small">下</hi>其</ab>
+<ab xml:id="c028R07" type="column" n="R07">術之盡<hi rend="small">二</hi>于此<hi rend="small">一</hi>者<hi rend="small">上</hi>也、蓋秦漢而上、無<hi rend="small">二</hi>執<hi rend="small">レ</hi>方以待<hi rend="small">レ</hi>病、對<hi rend="small">レ</hi>病</ab>
+<ab xml:id="c028R08" type="column" n="R08">而施<hi rend="small">レ</hi>方、<hi rend="small">一</hi>則何局方之有、雖<hi rend="small">レ</hi>有焉俟<hi rend="small">二</hi>其人<hi rend="small">一</hi>而傳、故謂<hi rend="small">二</hi>之</ab>
+<ab xml:id="c028R09" type="column" n="R09">禁方、<hi rend="small">一</hi>夫藥石之於<hi rend="small">二</hi>美疢、<hi rend="small">一</hi>慮<hi rend="small">二</hi>濫投以害<hi rend="small">一</hi><hi rend="small">レ</hi>人矣、有<hi rend="small">レ</hi>係<hi rend="small">二</hi>于命</ab>
+<ab xml:id="c028R10" type="column" n="R10">期<hi rend="small">一</hi>也、宜哉古方書之弗<hi rend="small">レ</hi>傳<hi rend="small">二</hi>于今<hi rend="small">一</hi>也、古方書之不<hi rend="small">レ</hi>傳、古之</ab>
+<ab xml:id="c028L01" type="column" n="L01">術不<hi rend="small">レ</hi>可<hi rend="small">二</hi>復闡、<hi rend="small">一</hi>抑亦可<hi rend="small">レ</hi>惜也、降至<hi rend="small">二</hi>仲景氏、<hi rend="small">一</hi>始論<hi rend="small">二</hi>脉證、悉</ab>
+<ab xml:id="c028L02" type="column" n="L02">處<hi rend="small">二</hi>其方、<hi rend="small">一</hi>而傳、<hi rend="small">一</hi>亦慮<hi rend="small">二</hi>濫投害<hi rend="small">一</hi><hi rend="small">レ</hi>人矣、古之術斯得<hi rend="small">二</hi>復闡、<hi rend="small">一</hi>自<hi rend="small">レ</hi></ab>
+<ab xml:id="c028L03" type="column" n="L03">茲下迨<hi rend="small">二</hi>唐宋之間、<hi rend="small">一</hi>方無<hi rend="small">レ</hi>禁焉、錄而傳者、浩翰墨篇汗</ab>
+<ab xml:id="c028L04" type="column" n="L04">牛充棟、乃至<hi rend="small">二</hi>執<hi rend="small">レ</hi>方以待<hi rend="small">一</hi><hi rend="small">レ</hi>病、然古之流風尚未<hi rend="small">レ</hi>泯、如<hi rend="small">二</hi>肘</ab>
+<ab xml:id="c028L05" type="column" n="L05">後、千金、博濟、聖苑、小品、極師、深師、廣濟、集驗、刪繁、近</ab>
+<ab xml:id="c028L06" type="column" n="L06">效、支法存范汪延年胡洽必效斗門楊師廣利傳信</ab>
+<ab xml:id="c028L07" type="column" n="L07">靈寶普救、兵部、古今錄驗、崔氏、孫氏、張文仲、許仁則</ab>
+<ab xml:id="c028L08" type="column" n="L08">等諸家之方、<hi rend="small">一</hi>及楊魏方、三氏家藏方、衞生家寶方、十</ab>
+<ab xml:id="c028L09" type="column" n="L09">便良方、百一選方、助道方、御藥院方、易簡方、皆載<hi rend="small">二</hi>其</ab>
+<ab xml:id="c028L10" type="column" n="L10">禁方<hi rend="small">一</hi>者、而亦能守<hi rend="small">二</hi>古義、<hi rend="small">一</hi>故醫之於<hi rend="small">レ</hi>論也、唐宋之間特</ab>
+<pb n="029" facs="https://kokusho.nijl.ac.jp/biblio/300055543/canvas/28"/>
+<ab xml:id="c029R01" type="column" n="R01">以<hi rend="small">二</hi>巢源<hi rend="small">一</hi>爲<hi rend="small">二</hi>課試<hi rend="small">一</hi>耳、可<hi rend="small">レ</hi>見<hi rend="small">三</hi>長桑君之於<hi rend="small">二</hi>秦越人、有<hi rend="small">二</hi>其由</ab>
+<ab xml:id="c029R02" type="column" n="R02">也、<hi rend="small">一</hi>後世理學盛行、而醫道背馳、唯理是窮、宋政和中、</ab>
+<ab xml:id="c029R03" type="column" n="R03">寇宗奭出、論<hi rend="small">二</hi>藥性、<hi rend="small">一</hi>殊新奇、其立方頗失<hi rend="small">二</hi>古意、<hi rend="small">一</hi>降至<hi rend="small">二</hi>朱</ab>
+<ab xml:id="c029R04" type="column" n="R04">彥修、<hi rend="small">一</hi>亦益乖、其流風餘波、靡然被<hi rend="small">二</hi>天下、<hi rend="small">一</hi>於<hi rend="small">レ</hi>是乎、顓門</ab>
+<ab xml:id="c029R05" type="column" n="R05">之學廢而仲景氏之法泯焉、自<hi rend="small">レ</hi>此而金元明諸子、皆</ab>
+<ab xml:id="c029R06" type="column" n="R06">黜<hi rend="small">レ</hi>古舉<hi rend="small">レ</hi>今、敗<hi rend="small">レ</hi>人尊<hi rend="small">レ</hi>己、著<hi rend="small">レ</hi>書漫托<hi rend="small">二</hi>之於經書、<hi rend="small">一</hi>纖俳之習、</ab>
+<ab xml:id="c029R07" type="column" n="R07">旣至<hi rend="small">下</hi>以<hi rend="small">二</hi>傷寒<hi rend="small">一</hi>爲<hi rend="small">レ</hi>典、以<hi rend="small">二</hi>雜證<hi rend="small">一</hi>爲<hi rend="small">上</hi><hi rend="small">レ</hi>謨矣、支離零亂、每云<hi rend="small">二</hi>發</ab>
+<ab xml:id="c029R08" type="column" n="R08">古人之秘、<hi rend="small">一</hi>殊不<hi rend="small">レ</hi>知、古人所<hi rend="small">レ</hi>舍者、皆是糟粕而已、古方</ab>
+<ab xml:id="c029R09" type="column" n="R09">固治<hi rend="small">二</hi>今病、<hi rend="small">一</hi>新方豈有<hi rend="small">下</hi>治<hi rend="small">二</hi>古病<hi rend="small">一</hi>之理<hi rend="small">上</hi>邪、是吾古方書之</ab>
+<ab xml:id="c029R10" type="column" n="R10">學、所<hi rend="small">二</hi>以由起<hi rend="small">一</hi>也、凡事不<hi rend="small">レ</hi>師<hi rend="small">レ</hi>古、古人所<hi rend="small">レ</hi>非、爲<hi rend="small">レ</hi>醫者何遺</ab>
+<ab xml:id="c029L01" type="column" n="L01">忘<hi rend="small">レ</hi>之、詩曰、不<hi rend="small">レ</hi>愆不<hi rend="small">レ</hi>忘率<hi rend="small">二</hi>由舊章、<hi rend="small">一</hi></ab>
+<ab xml:id="c029L02" type="column" n="L02">往昔之於<hi rend="small">レ</hi>事之爲<hi rend="small">一</hi>也、非<hi rend="small">下</hi>俟<hi rend="small">二</hi>其人<hi rend="small">一</hi>而口授面命<hi rend="small">上</hi>則必有<hi rend="small">レ</hi></ab>
+<ab xml:id="c029L03" type="column" n="L03">所<hi rend="small">レ</hi>不<hi rend="small">レ</hi>盡焉、夫聖人之作<hi rend="small">二</hi>春秋<hi rend="small">一</hi>也、旣深<hi rend="small">二</hi>其文辭<hi rend="small">一</hi>矣、然猶</ab>
+<ab xml:id="c029L04" type="column" n="L04">不<hi rend="small">二</hi>敢公傳<hi rend="small">一</hi><hi rend="small">レ</hi>道<hi rend="small">レ</hi>之、口<hi rend="small">二</hi>授弟子、<hi rend="small">一</hi>至<hi rend="small">二</hi>後世、<hi rend="small">一</hi>然後其書出焉、其</ab>
+<ab xml:id="c029L05" type="column" n="L05">所<hi rend="small">二</hi>以慮<hi rend="small">下</hi>患之道微、<hi rend="small">上</hi>也、仲景氏之立<hi rend="small">二</hi>言於傷寒、<hi rend="small">一</hi>而錄<hi rend="small">二</hi>諸</ab>
+<ab xml:id="c029L06" type="column" n="L06">方策<hi rend="small">一</hi>也、亦然、或詳或略、忽現忽隱、正是神龍見<hi rend="small">レ</hi>首不<hi rend="small">レ</hi></ab>
+<ab xml:id="c029L07" type="column" n="L07">見<hi rend="small">レ</hi>尾、見<hi rend="small">レ</hi>尾不<hi rend="small">レ</hi>見<hi rend="small">レ</hi>首之妙用、大開<hi rend="small">二</hi>後學辨證施治之法</ab>
+<ab xml:id="c029L08" type="column" n="L08">門、<hi rend="small">一</hi>其爲<hi rend="small">二</hi>天下後世<hi rend="small">一</hi>慮也深矣、然當<hi rend="small">二</hi>是時<hi rend="small">一</hi>民事之未<hi rend="small">レ</hi>暇<hi rend="small">レ</hi></ab>
+<ab xml:id="c029L09" type="column" n="L09">致<hi rend="small">二</hi>之於通邑<hi rend="small">一</hi>乎、將藏<hi rend="small">二</hi>名山、<hi rend="small">一</hi>莫<hi rend="small">レ</hi>或<hi rend="small">二</hi>人之能知<hi rend="small">一</hi><hi rend="small">レ</hi>之乎、西晉</ab>
+<ab xml:id="c029L10" type="column" n="L10">之時、得<hi rend="small">二</hi>叔和氏、<hi rend="small">一</hi>僅顯<hi rend="small">二</hi>于世、<hi rend="small">一</hi>隋唐之間、又秘<hi rend="small">二</hi>于江南諸</ab>
+<pb n="030" facs="https://kokusho.nijl.ac.jp/biblio/300055543/canvas/29"/>
+<ab xml:id="c030R01" type="column" n="R01">師、<hi rend="small">一</hi>若存若<hi rend="small">レ</hi>亡、於<hi rend="small">レ</hi>是本論殘缺、其不<hi rend="small">レ</hi>可<hi rend="small">レ</hi>得而識者、亦復</ab>
+<ab xml:id="c030R02" type="column" n="R02">不<hi rend="small">レ</hi>鮮、君子於<hi rend="small">二</hi>其所<hi rend="small">レ</hi>不<hi rend="small">レ</hi>知<hi rend="small">一</hi>蓋闕如也、豈足<hi rend="small">二</hi>以爲<hi rend="small">一</hi><hi rend="small">レ</hi>耻乎、夫</ab>
+<ab xml:id="c030R03" type="column" n="R03">聖人旣沒、微言絕、七十子已死、異議起、當<hi rend="small">二</hi>春秋戰國</ab>
+<ab xml:id="c030R04" type="column" n="R04">之際、<hi rend="small">一</hi>聖人之大道、與<hi rend="small">二</hi>天下國家<hi rend="small">一</hi>共分崩離析矣、豈得<hi rend="small">レ</hi></ab>
+<ab xml:id="c030R05" type="column" n="R05">不<hi rend="small">二</hi>命與數<hi rend="small">一</hi>乎、鳴乎聖人大道、猶且然、況於<hi rend="small">三</hi>醫之爲<hi rend="small">二</hi>小</ab>
+<ab xml:id="c030R06" type="column" n="R06">技<hi rend="small">一</hi>乎、方今去<hi rend="small">二</hi>仲景氏、<hi rend="small">一</hi>亦久遠、其人與骨已朽矣、旦暮</ab>
+<ab xml:id="c030R07" type="column" n="R07">親炙之所<hi rend="small">レ</hi>不<hi rend="small">レ</hi>可<hi rend="small">二</hi>曾得<hi rend="small">一</hi>也、獨幸有<hi rend="small">二</hi>其書之存、<hi rend="small">一</hi>則鏌鋣假</ab>
+<ab xml:id="c030R08" type="column" n="R08">令爲<hi rend="small">二</hi>蟻鼻之缺、<hi rend="small">一</hi>非<hi rend="small">二</hi>鉛刀同日之談、<hi rend="small">一</hi>瑾瑜之微瑕、固莫<hi rend="small">レ</hi></ab>
+<ab xml:id="c030R09" type="column" n="R09">損<hi rend="small">二</hi>於瑩<hi rend="small">一</hi>惟賴<hi rend="small">二</hi>此方策<hi rend="small">一</hi>耳、宋以還列<hi rend="small">二</hi>之于學官、<hi rend="small">一</hi>以爲<hi rend="small">二</hi>治</ab>
+<ab xml:id="c030R10" type="column" n="R10">術之甲令、<hi rend="small">一</hi>豈不<hi rend="small">二</hi>大幸<hi rend="small">一</hi>哉、</ab>
+<ab xml:id="c030L01" type="column" n="L01">孔子曰、溫<hi rend="small">レ</hi>古知<hi rend="small">レ</hi>新、今之於<hi rend="small">レ</hi>醫、最有<hi rend="small">二</hi>此義、<hi rend="small">一</hi>夫世載<hi rend="small">レ</hi>道以</ab>
+<ab xml:id="c030L02" type="column" n="L02">變、道載<hi rend="small">レ</hi>藝以遷、漢有<hi rend="small">二</hi>五行之弊、<hi rend="small">一</hi>晉有<hi rend="small">二</hi>淸言之蕩、<hi rend="small">一</hi>李唐</ab>
+<ab xml:id="c030L03" type="column" n="L03">之神仙、趙宋之性理、漸滲<hi rend="small">二</hi>于吾醫之道、<hi rend="small">一</hi>降及<hi rend="small">二</hi>元明、<hi rend="small">一</hi>遂</ab>
+<ab xml:id="c030L04" type="column" n="L04">還<hi rend="small">二</hi>轍軛、<hi rend="small">一</hi>攪<hi rend="small">二</hi>舊轍、<hi rend="small">一</hi>故今之陰陽、非<hi rend="small">二</hi>古之所<hi rend="small">レ</hi>謂陰陽<hi rend="small">一</hi>也、今</ab>
+<ab xml:id="c030L05" type="column" n="L05">之五行、非<hi rend="small">二</hi>古之所<hi rend="small">レ</hi>謂五行<hi rend="small">一</hi>也、是以精<hi rend="small">二</hi>於古<hi rend="small">一</hi>者必略<hi rend="small">二</hi>於</ab>
+<ab xml:id="c030L06" type="column" n="L06">今、<hi rend="small">一</hi>拘<hi rend="small">二</hi>于法<hi rend="small">一</hi>者必窘<hi rend="small">二</hi>於用、<hi rend="small">一</hi>主<hi rend="small">レ</hi>今者必暗<hi rend="small">二</hi>于古、<hi rend="small">一</hi>執<hi rend="small">レ</hi>方者必</ab>
+<ab xml:id="c030L07" type="column" n="L07">迷<hi rend="small">二</hi>于疾、<hi rend="small">一</hi>誰知<hi rend="small">二</hi>變遷之由、<hi rend="small">一</hi>而以<hi rend="small">レ</hi>法爲<hi rend="small">レ</hi>師、以<hi rend="small">レ</hi>病爲<hi rend="small">レ</hi>器、以<hi rend="small">レ</hi>古</ab>
+<ab xml:id="c030L08" type="column" n="L08">持<hi rend="small">レ</hi>今、以<hi rend="small">レ</hi>一行<hi rend="small">レ</hi>萬焉、溫<hi rend="small">レ</hi>古知<hi rend="small">レ</hi>新之教、不<hi rend="small">二</hi>亦宜<hi rend="small">一</hi>哉、本邦近</ab>
+<ab xml:id="c030L09" type="column" n="L09">世業<hi rend="small">レ</hi>醫者、以<hi rend="small">二</hi>古方後世<hi rend="small">一</hi>名<hi rend="small">二</hi>其科、<hi rend="small">一</hi>是亦其道之所<hi rend="small">二</hi>以絲</ab>
+<ab xml:id="c030L10" type="column" n="L10">裂<hi rend="small">一</hi>也、夫疾無<hi rend="small">二</hi>古今之差、<hi rend="small">一</hi>則方曷有<hi rend="small">二</hi>古今之別<hi rend="small">一</hi>哉、仲景</ab>
+<pb n="031" facs="https://kokusho.nijl.ac.jp/biblio/300055543/canvas/30"/>
+<ab xml:id="c031R01" type="column" n="R01">氏之治<hi rend="small">レ</hi>疾也、惟草木蟲石耳、劉張李朱之所<hi rend="small">レ</hi>爲、亦惟</ab>
+<ab xml:id="c031R02" type="column" n="R02">草木蟲石也、然則宋元以降、亦曷謂<hi rend="small">三</hi>非<hi rend="small">二</hi>古之遺方<hi rend="small">一</hi>哉、</ab>
+<ab xml:id="c031R03" type="column" n="R03">蓋設<hi rend="small">レ</hi>名論<hi rend="small">レ</hi>疾、然後疾有<hi rend="small">二</hi>古今、<hi rend="small">一</hi>由<hi rend="small">レ</hi>方施<hi rend="small">レ</hi>治、然後治有<hi rend="small">二</hi>古</ab>
+<ab xml:id="c031R04" type="column" n="R04">今、<hi rend="small">一</hi>周官所<hi rend="small">レ</hi>載、左傳所<hi rend="small">レ</hi>記一二厲瘧之外、不<hi rend="small">二</hi>復多及<hi rend="small">一</hi>焉、</ab>
+<ab xml:id="c031R05" type="column" n="R05">仲景氏以<hi rend="small">二</hi>三陰三陽<hi rend="small">一</hi>立<hi rend="small">レ</hi>言、而非<hi rend="small">二</hi>後人分門之撰、<hi rend="small">一</hi>是故</ab>
+<ab xml:id="c031R06" type="column" n="R06">推<hi rend="small">レ</hi>名不<hi rend="small">レ</hi>足<hi rend="small">二</hi>以知<hi rend="small">一</hi><hi rend="small">レ</hi>疾、檢<hi rend="small">レ</hi>方不<hi rend="small">レ</hi>足<hi rend="small">二</hi>以取<hi rend="small">一</hi><hi rend="small">レ</hi>效也、果其有<hi rend="small">二</hi>古今</ab>
+<ab xml:id="c031R07" type="column" n="R07">邪、<hi rend="small">一</hi>果其無<hi rend="small">二</hi>古今<hi rend="small">一</hi>邪、方技之有<hi rend="small">二</hi>古今、<hi rend="small">一</hi>抑起<hi rend="small">二</hi>於庸工之爲<hi rend="small">一</hi></ab>
+<ab xml:id="c031R08" type="column" n="R08">邪、噫不<hi rend="small">レ</hi>得<hi rend="small">レ</hi>已之勢耳</ab>
+<ab xml:id="c031R09" type="column" n="R09">病派之分、自<hi rend="small">二</hi>巢氏<hi rend="small">一</hi>始也、疾失<hi rend="small">二</hi>其本、<hi rend="small">一</hi>亦自<hi rend="small">二</hi>巢氏<hi rend="small">一</hi>始也、何</ab>
+<ab xml:id="c031R10" type="column" n="R10">者、如<hi rend="small">二</hi>千金外臺、聖惠總錄、<hi rend="small">一</hi>諸書、皆原<hi rend="small">二</hi>于此、<hi rend="small">一</hi>各設<hi rend="small">二</hi>病門</ab>
+<ab xml:id="c031L01" type="column" n="L01">而以<hi rend="small">二</hi>傷寒<hi rend="small">一</hi>爲<hi rend="small">二</hi>一門<hi rend="small">一</hi>者、旣非<hi rend="small">二</hi>仲景氏之本旨<hi rend="small">一</hi>也、朱好謙</ab>
+<ab xml:id="c031L02" type="column" n="L02">云、巢元方作<hi rend="small">二</hi>病源書、<hi rend="small">一</hi>孫思邈作<hi rend="small">二</hi>千金方、<hi rend="small">一</hi>蓋辭益繁、而</ab>
+<ab xml:id="c031L03" type="column" n="L03">理愈昧、嗟呼言哉、夫疾病之於<hi rend="small">二</hi>轉機<hi rend="small">一</hi>何限、巢氏以<hi rend="small">三</hi>該</ab>
+<ab xml:id="c031L04" type="column" n="L04">博之資、敍<hi rend="small">二</hi>一千七百二十七候、<hi rend="small">一</hi>猶且不<hi rend="small">レ</hi>能<hi rend="small">レ</hi>盡焉、然病</ab>
+<ab xml:id="c031L05" type="column" n="L05">之百端一言以蔽<hi rend="small">レ</hi>之、曰寒則散<hi rend="small">レ</hi>之、熱則去<hi rend="small">レ</hi>之、老子曰、少</ab>
+<ab xml:id="c031L06" type="column" n="L06">則得、多則惑、仲景氏之辨<hi rend="small">二</hi>脉證<hi rend="small">一</hi>惟是寒熱二道、易而</ab>
+<ab xml:id="c031L07" type="column" n="L07">易<hi rend="small">レ</hi>據、簡而易<hi rend="small">レ</hi>從、規<hi rend="small">二</hi>則之于萬病<hi rend="small">一</hi>不<hi rend="small">レ</hi>可<hi rend="small">レ</hi>易、巢氏能易<hi rend="small">レ</hi>之、</ab>
+<ab xml:id="c031L08" type="column" n="L08">多見<hi rend="small">二</hi>其不<hi rend="small">一</hi><hi rend="small">レ</hi>知<hi rend="small">レ</hi>量、然其世但有<hi rend="small">二</hi>淸言之餘禍、<hi rend="small">一</hi>未<hi rend="small">レ</hi>有<hi rend="small">二</hi>運氣</ab>
+<ab xml:id="c031L09" type="column" n="L09">之弊、<hi rend="small">一</hi>故言<hi rend="small">二</hi>風寒二氣、<hi rend="small">一</hi>而不<hi rend="small">レ</hi>及<hi rend="small">二</hi>淫熱之說、<hi rend="small">一</hi>非<hi rend="small">レ</hi>如<hi rend="small">下</hi>守眞因<hi rend="small">二</hi></ab>
+<ab xml:id="c031L10" type="column" n="L10">于病機一十九條、<hi rend="small">一</hi>作<hi rend="small">二</hi>萬病皆屬<hi rend="small">レ</hi>熱之言、<hi rend="small">一</hi>更樹<hi rend="small">二</hi>赤幟、<hi rend="small">一</hi>將<hi rend="small">下</hi></ab>
+<pb n="032" facs="https://kokusho.nijl.ac.jp/biblio/300055543/canvas/31"/>
+<ab xml:id="c032R01" type="column" n="R01">驅<hi rend="small">二</hi>傷寒、<hi rend="small">一</hi>而入<hi rend="small">中</hi>於其範圍<hi rend="small">上</hi>者此<hi rend="small">甲</hi>也、</ab>
+<ab xml:id="c032R02" type="column" n="R02">仲景氏之立<hi rend="small">レ</hi>論也抑亦英偉之質而其智之深遠邪</ab>
+<ab xml:id="c032R03" type="column" n="R03">不<hi rend="small">レ</hi>假<hi rend="small">二</hi>儒者之言<hi rend="small">一</hi>不<hi rend="small">レ</hi>用<hi rend="small">二</hi>道家之說<hi rend="small">一</hi>勤求<hi rend="small">二</hi>古訓<hi rend="small">一</hi>博采<hi rend="small">二</hi>衆方<hi rend="small">一</hi></ab>
+<ab xml:id="c032R04" type="column" n="R04">其文辭之深奧典雅也除<hi rend="small">二</hi>易春秋之外<hi rend="small">一</hi>無<hi rend="small">二</hi>復其比<hi rend="small">一</hi>焉</ab>
+<ab xml:id="c032R05" type="column" n="R05">是以後學者不<hi rend="small">下</hi>以<hi rend="small">二</hi>目之與<hi rend="small">一</hi><hi rend="small">レ</hi>心置<hi rend="small">中</hi>之於古<hi rend="small">上</hi>則不<hi rend="small">レ</hi>能<hi rend="small">レ</hi>搜<hi rend="small">二</hi>其</ab>
+<ab xml:id="c032R06" type="column" n="R06">極致<hi rend="small">一</hi>矣豈可<hi rend="small">下</hi>比<hi rend="small">二</hi>之素靈之書<hi rend="small">一</hi>視<hi rend="small">上</hi>焉哉陶華云傷寒一</ab>
+<ab xml:id="c032R07" type="column" n="R07">書人但知<hi rend="small">レ</hi>爲<hi rend="small">二</hi>方家之祖<hi rend="small">一</hi>未<hi rend="small">レ</hi>解<hi rend="small">下</hi>作<hi rend="small">二</hi>秦漢之文字<hi rend="small">一</hi>觀<hi rend="small">上</hi>知<hi rend="small">レ</hi>言</ab>
+<ab xml:id="c032R08" type="column" n="R08">哉素靈之爲<hi rend="small">レ</hi>書合<hi rend="small">二</hi>論神仙養生陰陽之三家<hi rend="small">一</hi>而文字</ab>
+<ab xml:id="c032R09" type="column" n="R09">之多樣也或詰屈或平穩併手數口猶<hi rend="small">二</hi>百家衣<hi rend="small">一</hi>帶<hi rend="small">二</hi>其</ab>
+<ab xml:id="c032R10" type="column" n="R10">辭氣<hi rend="small">一</hi>固不<hi rend="small">レ</hi>能<hi rend="small">レ</hi>外<hi rend="small">二</hi>於先秦之上<hi rend="small">一</hi>雖<hi rend="small">レ</hi>然素問與<hi rend="small">二</hi>本草<hi rend="small">一</hi>者猶</ab>
+<ab xml:id="c032L01" type="column" n="L01">古語之可<hi rend="small">レ</hi>法<hi rend="small">二</hi>于今<hi rend="small">一</hi>者雜<hi rend="small">二</hi>存乎其間<hi rend="small">一</hi>則非<hi rend="small">レ</hi>可<hi rend="small">二</hi>全廢<hi rend="small">一</hi>也蓋</ab>
+<ab xml:id="c032L02" type="column" n="L02">後之醫人淳于意王叔和之徒傅<hi rend="small">二</hi>會陰陽旺相之說</ab>
+<ab xml:id="c032L03" type="column" n="L03">葛洪之輩又添<hi rend="small">レ</hi>之以<hi rend="small">二</hi>神仙道術之言<hi rend="small">一</hi>增多次注爲<hi rend="small">二</hi>二</ab>
+<ab xml:id="c032L04" type="column" n="L04">書<hi rend="small">一</hi>者也故陶弘景以爲應<hi rend="small">二</hi>素問同類<hi rend="small">一</hi>但後人多更脩</ab>
+<ab xml:id="c032L05" type="column" n="L05">飾<hi rend="small">一</hi><hi rend="small">レ</hi>之爾如<hi rend="small">二</hi>靈樞<hi rend="small">一</hi>固一家言晁氏曰好事者於<hi rend="small">二</hi>皇甫謐</ab>
+<ab xml:id="c032L06" type="column" n="L06">所<hi rend="small">レ</hi>集內經倉公論中<hi rend="small">一</hi>鈔<hi rend="small">二</hi>出<hi rend="small">一</hi><hi rend="small">レ</hi>之名爲<hi rend="small">二</hi>古書<hi rend="small">一</hi>也故彼書之</ab>
+<ab xml:id="c032L07" type="column" n="L07">別<hi rend="small">三</hi>于數部<hi rend="small">一</hi>以說<hi rend="small">二</hi>醫理<hi rend="small">一</hi>也其謂<hi rend="small">三</hi>之存<hi rend="small">二</hi>農黃氏之遺於十</ab>
+<ab xml:id="c032L08" type="column" n="L08">之一二<hi rend="small">一</hi>則可也謂<hi rend="small">三</hi>之農黃氏之道盡備<hi rend="small">一</hi>則惑也今將<hi rend="small">下</hi></ab>
+<ab xml:id="c032L09" type="column" n="L09">讀<hi rend="small">二</hi>素靈本草<hi rend="small">一</hi>以考<hi rend="small">中</hi>信于此<hi rend="small">上</hi>豈可<hi rend="small">レ</hi>不<hi rend="small">二</hi>善擇<hi rend="small">一</hi>哉徂徠氏之</ab>
+<ab xml:id="c032L10" type="column" n="L10">作<hi rend="small">二</hi>素問評論<hi rend="small">一</hi>文辭加<hi rend="small">二</hi>批點<hi rend="small">一</hi>舉<hi rend="small">二</hi>混淆<hi rend="small">一</hi>明如<hi rend="small">レ</hi>火然其評<hi rend="small">レ</hi>之</ab>
+<pb n="033" facs="https://kokusho.nijl.ac.jp/biblio/300055543/canvas/32"/>
+<ab xml:id="c033R01" type="column" n="R01">簡且略後人或失<hi rend="small">レ</hi>約其所<hi rend="small">二</hi>批點<hi rend="small">一</hi>亦未<hi rend="small">レ</hi>爲<hi rend="small">レ</hi>得<hi rend="small">二</hi>古之術<hi rend="small">一</hi>也</ab>
+<ab xml:id="c033R02" type="column" n="R02">東洞先生亦著<hi rend="small">二</hi>古書醫言<hi rend="small">一</hi>曰摘<hi rend="small">下</hi>其古語關<hi rend="small">二</hi>係于醫事<hi rend="small">一</hi></ab>
+<ab xml:id="c033R03" type="column" n="R03">之要<hi rend="small">上</hi>然其所<hi rend="small">二</hi>采錄<hi rend="small">一</hi>繫爲<hi rend="small">二</hi>國醫之論<hi rend="small">一</hi>爲<hi rend="small">二</hi>陰陽醫之理<hi rend="small">一</hi>爲<hi rend="small">二</hi></ab>
+<ab xml:id="c033R04" type="column" n="R04">食醫之事<hi rend="small">一</hi>其要者漏脫却夥矣余亦不<hi rend="small">レ</hi>能<hi rend="small">レ</hi>無<hi rend="small">二</hi>遺憾于</ab>
+<ab xml:id="c033R05" type="column" n="R05">斯二書<hi rend="small">一</hi>也夫軒岐氏之所<hi rend="small">レ</hi>敘也祇是一熱病故謂<hi rend="small">下</hi>人</ab>
+<ab xml:id="c033R06" type="column" n="R06">傷<hi rend="small">二</hi>於寒<hi rend="small">一</hi>爲<hi rend="small">レ</hi>病<hi rend="small">レ</hi>熱者<hi rend="small">上</hi>彼其所<hi rend="small">レ</hi>論三陰也即此其所謂陽</ab>
+<ab xml:id="c033R07" type="column" n="R07">明證也是主<hi rend="small">レ</hi>常而不<hi rend="small">レ</hi>及<hi rend="small">二</hi>變<hi rend="small">一</hi>仲景氏謂或寒或熱而不</ab>
+<ab xml:id="c033R08" type="column" n="R08"><hi rend="small">レ</hi>一者備<hi rend="small">二</hi>常與<hi rend="small">一レ</hi><hi rend="small">レ</hi>變而弗<hi rend="small">レ</hi>遺也陰陽本是寒熱之謂而非<hi rend="small">二</hi></ab>
+<ab xml:id="c033R09" type="column" n="R09">素問所謂陰陽二氣之<hi rend="small">レ</hi>義<hi rend="small">一</hi>是以運氣五行經絡度數</ab>
+<ab xml:id="c033R10" type="column" n="R10">可<hi rend="small">レ</hi>言<hi rend="small">二</hi>於彼<hi rend="small">一</hi>而不<hi rend="small">レ</hi>可<hi rend="small">レ</hi>言<hi rend="small">二</hi>於此<hi rend="small">一</hi>立論素不<hi rend="small">レ</hi>同<hi rend="small">二</hi>其旨<hi rend="small">一</hi>也故本</ab>
+<ab xml:id="c033L01" type="column" n="L01">論宜<hi rend="small">下</hi>以<hi rend="small">二</hi>本論讀<hi rend="small">上</hi><hi rend="small">レ</hi>之不<hi rend="small">三</hi>復求<hi rend="small">二</hi>素問<hi rend="small">一</hi>也後人不<hi rend="small">レ</hi>識<hi rend="small">二</hi>二書分</ab>
+<ab xml:id="c033L02" type="column" n="L02">鑣之故<hi rend="small">一</hi>彼此傳會強配<hi rend="small">二</hi>其目<hi rend="small">一</hi>可<hi rend="small">レ</hi>謂<hi rend="small">レ</hi>不<hi rend="small">レ</hi>知<hi rend="small">レ</hi>類矣然其法</ab>
+<ab xml:id="c033L03" type="column" n="L03">論之出<hi rend="small">二</hi>于一轍<hi rend="small">一</hi>者亦不<hi rend="small">レ</hi>爲<hi rend="small">二</hi>全無<hi rend="small">一</hi>也古不<hi rend="small">レ</hi>云乎先聖後</ab>
+<ab xml:id="c033L04" type="column" n="L04">聖其揆一也是亦考<hi rend="small">二</hi>于古<hi rend="small">一</hi>之一大關節不<hi rend="small">レ</hi>可<hi rend="small">レ</hi>不<hi rend="small">二</hi>講明</ab>
+<ab xml:id="c033L05" type="column" n="L05">焉<hi rend="small">一</hi></ab>
+<ab xml:id="c033L06" type="column" n="L06">古之名<hi rend="small">二</hi>於醫<hi rend="small">一</hi>者皆聖賢倜儻之士咸具<hi rend="small">二</hi>過<hi rend="small">レ</hi>人之識<hi rend="small">一</hi>故</ab>
+<ab xml:id="c033L07" type="column" n="L07">幹<hi rend="small">二</hi>旋造化<hi rend="small">一</hi>燮<hi rend="small">二</hi>理陰陽<hi rend="small">一</hi>以參<hi rend="small">二</hi>天地之化育<hi rend="small">一</hi>也余故曰爲<hi rend="small">二</hi></ab>
+<ab xml:id="c033L08" type="column" n="L08">君子醫<hi rend="small">一</hi>勿<hi rend="small">レ</hi>爲<hi rend="small">二</hi>小人醫<hi rend="small">一</hi>惟君子則立<hi rend="small">レ</hi>志有<hi rend="small">レ</hi>恒唯道之行</ab>
+<ab xml:id="c033L09" type="column" n="L09">小人不<hi rend="small">レ</hi>能<hi rend="small">レ</hi>行<hi rend="small">レ</hi>之惟利是圖纔讀<hi rend="small">二</hi>國字書<hi rend="small">一</hi>則鳴<hi rend="small">レ</hi>鼓沽<hi rend="small">二</hi>于</ab>
+<ab xml:id="c033L10" type="column" n="L10">市<hi rend="small">一</hi>只怕賈之不<hi rend="small">レ</hi>善也故偶觀<hi rend="small">二</hi>仲景氏之書<hi rend="small">一</hi>高不<hi rend="small">レ</hi>足<hi rend="small">二</hi>以</ab>
+<pb n="034" facs="https://kokusho.nijl.ac.jp/biblio/300055543/canvas/33"/>
+<ab xml:id="c034R01" type="column" n="R01">得<hi rend="small">レ</hi>名卑不<hi rend="small">レ</hi>足<hi rend="small">二</hi>以贍<hi rend="small">レ</hi>身編塵簡蠹束而埋<hi rend="small">二</hi>諸廢籍之中<hi rend="small">一</hi></ab>
+<ab xml:id="c034R02" type="column" n="R02">迺曰稷契皋陶亦讀<hi rend="small">二</hi>何書<hi rend="small">一</hi>是何狎<hi rend="small">二</hi>大人<hi rend="small">一</hi>之甚稷契皋</ab>
+<ab xml:id="c034R03" type="column" n="R03">陶吾無<hi rend="small">二</hi>間然<hi rend="small">一</hi>其宅不<hi rend="small">レ</hi>有<hi rend="small">二</hi>垂殳斯暨伯與夔龍者<hi rend="small">一</hi>哉孔</ab>
+<ab xml:id="c034R04" type="column" n="R04">子謂夔達<hi rend="small">レ</hi>樂而不<hi rend="small">レ</hi>達<hi rend="small">レ</hi>禮謂<hi rend="small">二</hi>之偏<hi rend="small">一</hi>然載<hi rend="small">二</hi>于書典祭于學<hi rend="small">一</hi></ab>
+<ab xml:id="c034R05" type="column" n="R05">聖人君子之所<hi rend="small">二</hi>稱揚<hi rend="small">一</hi>其偏而賤也亦安耳如<hi rend="small">二</hi>吾醫<hi rend="small">一</hi>則</ab>
+<ab xml:id="c034R06" type="column" n="R06">實偏而伎也亦夔之倫哉然秩<hi rend="small">二</hi>于周公<hi rend="small">一</hi>伍<hi rend="small">二</hi>於良相英</ab>
+<ab xml:id="c034R07" type="column" n="R07">雄志士之所<hi rend="small">レ</hi>隱<hi rend="small">一</hi>則其伎而賤也亦安耳是以古之人</ab>
+<ab xml:id="c034R08" type="column" n="R08">以<hi rend="small">レ</hi>醫爲<hi rend="small">二</hi>生生之具<hi rend="small">一</hi>列<hi rend="small">二</hi>于天官之屬<hi rend="small">一</hi>故醫之道行後之</ab>
+<ab xml:id="c034R09" type="column" n="R09">人以<hi rend="small">レ</hi>醫爲<hi rend="small">二</hi>百工之徒<hi rend="small">一</hi>降<hi rend="small">二</hi>於九流之中<hi rend="small">一</hi>故醫之道廢君</ab>
+<ab xml:id="c034R10" type="column" n="R10">子不<hi rend="small">二</hi>與<hi rend="small">レ</hi>之齒<hi rend="small">一</hi>英雄耻<hi rend="small">レ</hi>隱由<hi rend="small">レ</hi>是通<hi rend="small">レ</hi>今博<hi rend="small">レ</hi>古者少而吾</ab>
+<ab xml:id="c034L01" type="column" n="L01">術遂不<hi rend="small">レ</hi>振雖<hi rend="small">二</hi>宏才強識<hi rend="small">一</hi>不<hi rend="small">レ</hi>能<hi rend="small">レ</hi>修<hi rend="small">レ</hi>術雖<hi rend="small">二</hi>鬻<unclear>繒</unclear>屠狗<hi rend="small">一</hi>亦能</ab>
+<ab xml:id="c034L02" type="column" n="L02">爲<hi rend="small">レ</hi>醫昔之爲<hi rend="small">レ</hi>仁爲<hi rend="small">レ</hi>孝者即今之所<hi rend="small">一</hi>以取<hi rend="small">レ</hi>名取<hi rend="small">レ</hi>利也詩</ab>
+<ab xml:id="c034L03" type="column" n="L03">曰予其懲而毖<hi rend="small">二</hi>后患<hi rend="small">一</hi>後之爲<hi rend="small">レ</hi>醫者其患在<hi rend="small">下</hi>志之不<hi rend="small">レ</hi>勵</ab>
+<ab xml:id="c034L04" type="column" n="L04">業之不<hi rend="small">レ</hi>勉行而不<hi rend="small">レ</hi>得<hi rend="small">二</hi>其道<hi rend="small">一</hi>入而不<hi rend="small">上</hi><hi rend="small">レ</hi>得<hi rend="small">二</hi>其門<hi rend="small">一</hi>由<hi rend="small">レ</hi>是欲<hi rend="small">下</hi>執<hi rend="small">二</hi></ab>
+<ab xml:id="c034L05" type="column" n="L05">古之術<hi rend="small">一</hi>以御<hi rend="small">中</hi>今之病<hi rend="small">上</hi>者勵<hi rend="small">レ</hi>志若<hi rend="small">二</hi>殷高宗能苦<hi rend="small">二</hi>其德藥</ab>
+<ab xml:id="c034L06" type="column" n="L06">瞑眩以瘳<hi rend="small">レ</hi>疾勉<hi rend="small">レ</hi>業若<hi rend="small">二</hi>齊王之食<hi rend="small">レ</hi>雞必食<hi rend="small">二</hi>其病數千而</ab>
+<ab xml:id="c034L07" type="column" n="L07">後可<hi rend="small">レ</hi>足矣夫稽<hi rend="small">レ</hi>古者志也御<hi rend="small">レ</hi>今者業也不<hi rend="small">二</hi>敢以<hi rend="small">レ</hi>志廢<hi rend="small">一</hi></ab>
+<ab xml:id="c034L08" type="column" n="L08"><hi rend="small">レ</hi>業也不<hi rend="small">二</hi>爲<hi rend="small">レ</hi>業棄<hi rend="small">一</hi><hi rend="small">レ</hi>志也志不<hi rend="small">レ</hi>可<hi rend="small">レ</hi>不<hi rend="small">レ</hi>勵焉業不<hi rend="small">レ</hi>可<hi rend="small">レ</hi>不<hi rend="small">レ</hi>勉焉</ab>
+<ab xml:id="c034L09" type="column" n="L09">今余則<hi rend="small">レ</hi>古辨<hi rend="small">レ</hi>今陳<hi rend="small">レ</hi>之以<hi rend="small">二</hi>志業<hi rend="small">一</hi>者欲<hi rend="small">下</hi>使<hi rend="small">二</hi>學者得<hi rend="small">一レ</hi>入<hi rend="small">二</hi>于傷</ab>
+<ab xml:id="c034L10" type="column" n="L10">寒之門<hi rend="small">一</hi>使<hi rend="small">上</hi><hi rend="small">三</hi>行者得<hi rend="small">二</hi>仲景氏之道<hi rend="small">一</hi>我豈好<hi rend="small">レ</hi>辯哉亦不<hi rend="small">レ</hi>得</ab>
+<pb n="035" facs="https://kokusho.nijl.ac.jp/biblio/300055543/canvas/34"/>
+<ab xml:id="c035R01" type="column" n="R01">已耳</ab>
+<ab xml:id="c035R02" type="column" n="R02">傷寒辨術終</ab>
+<ab xml:id="c035L01" type="column" n="L01">跋</ab>
+<ab xml:id="c035L02" type="column" n="L02">古昔豪傑之士、能修其業、而成其材者、齊</ab>
+<ab xml:id="c035L03" type="column" n="L03">得喪、一死生、睥睨萬物、浩々天地之間、蹈</ab>
+<ab xml:id="c035L04" type="column" n="L04">水火而不怵、嚙毛雪而不屈、見富貴利達、</ab>
+<ab xml:id="c035L05" type="column" n="L05">如敝屣、其所蓄念、鬱勃不止、迫而吐之、則</ab>
+<ab xml:id="c035L06" type="column" n="L06">其聲激昂悲壯、泣風雨、驚鬼神、而其著於</ab>
+<ab xml:id="c035L07" type="column" n="L07">文辭也、亦必浩然洋溢于毫端、此其故何</ab>
+<pb n="036" facs="https://kokusho.nijl.ac.jp/biblio/300055543/canvas/35"/>
+<ab xml:id="c036R01" type="column" n="R01">也、惟氣有以使之者也、其惟有是氣、故外</ab>
+<ab xml:id="c036R02" type="column" n="R02">物不能攪之、外物不能攪之、故能修其業、</ab>
+<ab xml:id="c036R03" type="column" n="R03">而成其材也、氣豈可不養焉哉、孟軻子曰、</ab>
+<ab xml:id="c036R04" type="column" n="R04">其爲氣也、至大至剛、以直養而無害、則塞</ab>
+<ab xml:id="c036R05" type="column" n="R05">于天地之間、予觀今世、未嘗無腴麗贍辯</ab>
+<ab xml:id="c036R06" type="column" n="R06">之才、然終莫能修其業、而成其材者、是無</ab>
+<ab xml:id="c036R07" type="column" n="R07">他、以不能養其氣也、故臨患難、處勢利、則</ab>
+<ab xml:id="c036L01" type="column" n="L01">決然退縮、盡喪其所守、而終與庸人同其</ab>
+<ab xml:id="c036L02" type="column" n="L02">歸矣、予嘗遊四方、多交學人才子、而未見</ab>
+<ab xml:id="c036L03" type="column" n="L03">能養其氣者也、能養其氣者、惟淺田識此</ab>
+<ab xml:id="c036L04" type="column" n="L04">其人也、識此信濃人、夙喜炎黃之術、慨然</ab>
+<ab xml:id="c036L05" type="column" n="L05">發憤、出游京師、就良師友講究刮磨、學殖</ab>
+<ab xml:id="c036L06" type="column" n="L06">多年、尤致思於仲景氏、乃於傷寒金匱之</ab>
+<ab xml:id="c036L07" type="column" n="L07">書、豁然有所悟、以爲萬病通治之樞機、盡</ab>
+<pb n="037" facs="https://kokusho.nijl.ac.jp/biblio/300055543/canvas/36"/>
+<ab xml:id="c037R01" type="column" n="R01">備于斯矣、然猶未自以爲足、又搜自魏晉</ab>
+<ab xml:id="c037R02" type="column" n="R02">以後、以至</ab>
+<ab xml:id="c037R03" type="column" n="R03">本邦醫治之書、咸集而讀之、於是益有得</ab>
+<ab xml:id="c037R04" type="column" n="R04">焉、乃舉試之、其取効不尠矣、乃游江都、卜</ab>
+<ab xml:id="c037R05" type="column" n="R05">居數年、寒酸不厭、朝研夕究、至今無倦怠、</ab>
+<ab xml:id="c037R06" type="column" n="R06">故其業日益進、是豈非能養其氣、而成其</ab>
+<ab xml:id="c037R07" type="column" n="R07">材者哉、識此又能屬文、好交天下之名士、</ab>
+<ab xml:id="c037L01" type="column" n="L01">而予也才識媕陋、固不足辱下交、然至其</ab>
+<ab xml:id="c037L02" type="column" n="L02">深喜炎黃之術、而不以窮餓易志、則頗有</ab>
+<ab xml:id="c037L03" type="column" n="L03">相類焉、故每得閑、則相會讀書談醫、其得</ab>
+<ab xml:id="c037L04" type="column" n="L04">益亦非淺尠也、識此編著頗夥、頃以其傷</ab>
+<ab xml:id="c037L05" type="column" n="L05">寒辨術示予、且曰、我初來江都、無幾病疫、</ab>
+<ab xml:id="c037L06" type="column" n="L06">孤客窮愁、艱苦百端、不堪戚々者數十日、</ab>
+<ab xml:id="c037L07" type="column" n="L07">尚自奮罷勉記其嘗所得者、以成此書、素</ab>
+<pb n="038" facs="https://kokusho.nijl.ac.jp/biblio/300055543/canvas/37"/>
+<ab xml:id="c038R01" type="column" n="R01">非欲示之於大方、然得知己之一言、是我</ab>
+<ab xml:id="c038R02" type="column" n="R02">所庶幾也、予聞其言、悚然良久、取其書讀</ab>
+<ab xml:id="c038R03" type="column" n="R03">之、則權衡古今、辨晰得失、陰陽之位、虛實</ab>
+<ab xml:id="c038R04" type="column" n="R04">之分、能盡其閫奧、使讀者殆如入仲景之</ab>
+<ab xml:id="c038R05" type="column" n="R05">門牆、而親覩其方法之富也、而其詞氣超</ab>
+<ab xml:id="c038R06" type="column" n="R06">邁、悲憤雜出、此豈鬱勃之氣、浩然洋溢于</ab>
+<ab xml:id="c038R07" type="column" n="R07">毫端者乎、嗚呼流離顛沛、英豪果銳、百折</ab>
+<ab xml:id="c038L01" type="column" n="L01">而不撓、尚娛著作、若識此者、豈非古之所</ab>
+<ab xml:id="c038L02" type="column" n="L02">謂豪傑之士乎、而此書之跋、不屬他而屬</ab>
+<ab xml:id="c038L03" type="column" n="L03">予者、蓋其酸醎之嗜、適與予有同臭味也、</ab>
+<ab xml:id="c038L04" type="column" n="L04">故予不敢辭、書數語而還之、</ab>
+<ab xml:id="c038L05" type="column" n="L05">弘化乙巳之秋九月　素行黑田孝識</ab>
+<pb n="039" facs="https://kokusho.nijl.ac.jp/biblio/300055543/canvas/38"/>
+<ab xml:id="c039R01" type="column" n="R01">淺田宗伯著述</ab>
+<ab xml:id="c039L01" type="column" n="L01">栗園淺田先生著述目錄</ab>
+<ab xml:id="c039L02" type="column" n="L02">傷寒辨術　一卷</ab>
+<ab xml:id="c039L03" type="column" n="L03"><hi rend="small">此書ハ傷寒ノ大要ヲ論シテ治術ノ規則ヲ立古方後世ノ弊ヲ悉シク辨シ｜タルモノ也初學ノ士コレヲ熟讀セハ規則胸中ニ判然トシ治療ニ益アルヘシ</hi></ab>
+<ab xml:id="c039L04" type="column" n="L04">傷寒雜證　三卷</ab>
+<ab xml:id="c039L05" type="column" n="L05"><hi rend="small">此書ハ傷寒ノ諸證ニ就テ其名義ト部位トヲ辨明シ疑惑ノ患ナカラシム｜下卷ハ金匱ノ病名病証ヲ悉シク辨シ治術ノ上ニ於テ發明スル處少ナカラス</hi></ab>
+<ab xml:id="c039L06" type="column" n="L06">傷寒論識　六卷</ab>
+<ab xml:id="c039L07" type="column" n="L07"><hi rend="small">此書ハ中西鷹山翁ノ遺意ヲ繼テ辨正名數解ノ未言及トコロヲ補ヒ疑｜義ハ諸家ニ折衷シ考證ニ泥マズ實用ニ親切ニシ本論ニ於テ一機軸ヲ開モノ也</hi></ab>
+<ab xml:id="c039L08" type="column" n="L08">雜病論識　五卷</ab>
+<ab xml:id="c039L09" type="column" n="L09"><hi rend="small">此書ハ今ノ金匱ハ古ノ雜病論ノ遺編ナルコヲ明シ乃其重復ヲ省キ雜病ノ｜規則トスベキモノヲ傷寒論識ノ例ニ倣ヒ諸家ヲ折衷精論シタルモノナリ</hi></ab>
+<ab xml:id="c039L10" type="column" n="L10">傷寒釋脈　一卷</ab>
+<pb n="040" facs="https://kokusho.nijl.ac.jp/biblio/300055543/canvas/39"/>
+<ab xml:id="c040R01" type="column" n="R01"><hi rend="small">此書ハ仲景ノ脈法ハ叔和以來ノ說ト異ナルコヲ辨シ乃本論ノ脈名ト脈狀ト｜ニ就テ其義ヲ論シ直ニ經ヲ以經ヲ證シ脈學ノ捷徑ヲ開クモノナリ</hi></ab>
+<ab xml:id="c040R02" type="column" n="R02">傷寒藥議　一卷</ab>
+<ab xml:id="c040R03" type="column" n="R03"><hi rend="small">此書ハ世ノ藥選藥徵ナドヽ違ヒ本草諸家ノ說ト仲景ノ方意トヲ深ク考ヘ｜其主能ト活用トヲ辨別シテ晉唐ノ諸本草皆本論ニ淵源スルコヲ知ラシム</hi></ab>
+<ab xml:id="c040R04" type="column" n="R04">傷寒吐則　一卷</ab>
+<ab xml:id="c040R05" type="column" n="R05"><hi rend="small">此書ハ近世吐方ノ術開クト雖概子和ノ流ニシテ法律トク人ヲ誤ルコ多キヲ｜歎シコレヲ長沙ノ法ニ本ヅキ其吐スヘキノ証確然タルモノヲ論シタルモノナリ</hi></ab>
+<ab xml:id="c040R06" type="column" n="R06">皇朝醫史　<hi rend="small">前編三卷｜後編三卷</hi></ab>
+<ab xml:id="c040R07" type="column" n="R07"><hi rend="small">此書ハ李濂ノ醫史ニ倣ヒ本朝上古ヨリノ名醫ノ傳ヲ裒集シ著述ナキモ｜ノハ往々其識見治術ヲ載テ尚友ノ一助トナス醫家ノ叢談トモ云ヘキ書也</hi></ab>
+<ab xml:id="c040R08" type="column" n="R08">杏園風藻　二卷</ab>
+<ab xml:id="c040R09" type="column" n="R09"><hi rend="small">此書ハ醫史ヲ著スノ餘暇古今名醫ノ詩歌ヲ集メ或ハ医史ニ載セザル人物ハ｜小傳ヲ附シテ醫人ノ風雅ヲ見ルニ足ラシム</hi></ab>
+<ab xml:id="c040R10" type="column" n="R10"><hi rend="small">以上九部凡二十七卷先生多年心思之所注不忍委之於寒煙飛塵將上｜梓以傳于同志因今舉其目於茲云　門人等謹誌</hi></ab>
+<ab xml:id="c040L01" type="column" n="L01">弘化二年乙巳十一月</ab>
+<ab xml:id="c040L02" type="column" n="L02">發行書林</ab>
+<ab xml:id="c040L03" type="column" n="L03">京都三條通堺町</ab>
+<ab xml:id="c040L04" type="column" n="L04">出雲寺文次郎</ab>
+<ab xml:id="c040L05" type="column" n="L05">大坂安堂寺町五丁目</ab>
+<ab xml:id="c040L06" type="column" n="L06">秋田屋太右衛門</ab>
+<ab xml:id="c040L07" type="column" n="L07">同　九之助橋壹丁目</ab>
+<ab xml:id="c040L08" type="column" n="L08">秋田屋良　助</ab>
+<ab xml:id="c040L09" type="column" n="L09">板元</ab>
+<ab xml:id="c040L10" type="column" n="L10">江戶日本橋通壹丁目</ab>
+<ab xml:id="c040L11" type="column" n="L11">須原屋茂兵衛</ab>
+<pb n="041" facs="https://kokusho.nijl.ac.jp/biblio/300055543/canvas/40"/>
+<ab xml:id="c041R01" type="column" n="R01"><hi rend="small">此書ハ仲景ノ脈法ハ叔和以來ノ說ト異ナルコヲ辨シ乃本論ノ脈名ト脈狀ト｜ニ就テ其義ヲ論シ直ニ經ヲ以經ヲ證シ脈學ノ捷徑ヲ開クモノナリ</hi></ab>
+<ab xml:id="c041R02" type="column" n="R02">傷寒藥議　一卷</ab>
+<ab xml:id="c041R03" type="column" n="R03"><hi rend="small">此書ハ世ノ藥選藥徵ナドヽ違ヒ本草諸家ノ說ト仲景ノ方意トヲ深ク考ヘ｜其主能ト活用トヲ辨別シテ晉唐ノ諸本草皆本論ニ淵源スルコヲ知ラシム</hi></ab>
+<ab xml:id="c041R04" type="column" n="R04">傷寒吐則　一卷</ab>
+<ab xml:id="c041R05" type="column" n="R05"><hi rend="small">此書ハ近世吐方ノ術開クト雖概子和ノ流ニシテ法律トク人ヲ誤ルコ多キヲ｜歎シコレヲ長沙ノ法ニ本ヅキ其吐スヘキノ証確然タルモノヲ論シタルモノナリ</hi></ab>
+<ab xml:id="c041R06" type="column" n="R06">皇朝醫史　<hi rend="small">前編三卷｜後編三卷</hi></ab>
+<ab xml:id="c041R07" type="column" n="R07"><hi rend="small">此書ハ李濂ノ醫史ニ倣ヒ本朝上古ヨリノ名醫ノ傳ヲ裒集シ著述ナキモ｜ノハ往々其識見治術ヲ載テ尚友ノ一助トナス醫家ノ叢談トモ云ヘキ書也</hi></ab>
+<ab xml:id="c041R08" type="column" n="R08">杏園風藻　二卷</ab>
+<ab xml:id="c041R09" type="column" n="R09"><hi rend="small">此書ハ醫史ヲ著スノ餘暇古今名醫ノ詩歌ヲ集メ或ハ医史ニ載セザル人物ハ｜小傳ヲ附シテ醫人ノ風雅ヲ見ルニ足ラシム</hi></ab>
+<ab xml:id="c041R10" type="column" n="R10"><hi rend="small">以上九部凡二十七卷先生多年心思之所注不忍委之於寒煙飛塵將上｜梓以傳于同志因今舉其目於茲云　門人等謹誌</hi></ab>
+<ab xml:id="c041L01" type="column" n="L01">弘化二<unclear>年</unclear></ab>
+<ab xml:id="c041L02" type="column" n="L02">發行書</ab>
+<pb n="042" facs="https://kokusho.nijl.ac.jp/biblio/300055543/canvas/41"/></div></body></text></TEI>
